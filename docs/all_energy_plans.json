@@ -4705,7 +4705,6 @@
           "main_api_response": {
             "planId": "AGL1067278MRE2",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "benefitPeriod": "Ongoing",
@@ -4850,13 +4849,14 @@
                   ]
                 }
               ],
-              "planName": "Residential Netflix Plan - 3rd Party No Exit Fee",
-              "retailerId": "9620",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "AGL",
               "planId": "AGL1067278MRE2",
-              "retailerCode": "AGL"
+              "planName": "Residential Netflix Plan - 3rd Party No Exit Fee",
+              "retailerCode": "AGL",
+              "retailerId": "9620",
+              "retailerName": "AGL",
+              "tariffType": "TOU"
             },
             "planType": "E#R#AGL1067278MRE2",
             "postcode": 5097,
@@ -4921,8 +4921,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "M",
-                "tariffType": "TOU",
+                "batchId": 1175029,
                 "contract": [
                   {
                     "benefitPeriod": "Ongoing",
@@ -5139,30 +5138,32 @@
                     "isFixed": false
                   }
                 ],
+                "customerType": "R",
+                "distributor": "SA Power Networks",
+                "effectiveDate": "2026-10-01",
+                "expiryDate": "2026-12-09",
+                "fuelType": "E",
+                "genAvailable": true,
+                "planId": "AGL1067278MRE2",
                 "planName": "Residential Netflix Plan - 3rd Party No Exit Fee",
                 "planStatus": "PUBLISHED",
+                "planType": "M",
+                "retailerCode": "AGL",
+                "retailerId": "9620",
+                "retailerName": "AGL",
+                "state": "SA",
                 "supplyArea": [
                   {
                     "name": "SA Power Networks",
                     "id": "42"
                   }
                 ],
-                "batchId": 1175029,
-                "retailerId": "9620",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "tags": [
                   ";#Time of use;#",
                   "AGLMKTRE0024038",
                   "TOU_INT"
                 ],
-                "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "AGL",
-                "planId": "AGL1067278MRE2",
-                "retailerCode": "AGL",
-                "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "tariffType": "TOU"
               },
               "planId": "AGL1067278MRE2",
               "postcodes": {
@@ -7589,7 +7590,6 @@
           "main_api_response": {
             "planId": "AGL1067291MRE2",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -7724,13 +7724,14 @@
                   ]
                 }
               ],
-              "planName": "Residential Smart Saver - 3rd Party",
-              "retailerId": "9620",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "AGL",
               "planId": "AGL1067291MRE2",
-              "retailerCode": "AGL"
+              "planName": "Residential Smart Saver - 3rd Party",
+              "retailerCode": "AGL",
+              "retailerId": "9620",
+              "retailerName": "AGL",
+              "tariffType": "TOU"
             },
             "planType": "E#R#AGL1067291MRE2",
             "postcode": 5097,
@@ -7795,8 +7796,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "M",
-                "tariffType": "TOU",
+                "batchId": 1175029,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -8002,30 +8002,32 @@
                     "isFixed": false
                   }
                 ],
+                "customerType": "R",
+                "distributor": "SA Power Networks",
+                "effectiveDate": "2026-10-01",
+                "expiryDate": "2026-12-09",
+                "fuelType": "E",
+                "genAvailable": true,
+                "planId": "AGL1067291MRE2",
                 "planName": "Residential Smart Saver - 3rd Party",
                 "planStatus": "PUBLISHED",
+                "planType": "M",
+                "retailerCode": "AGL",
+                "retailerId": "9620",
+                "retailerName": "AGL",
+                "state": "SA",
                 "supplyArea": [
                   {
                     "name": "SA Power Networks",
                     "id": "42"
                   }
                 ],
-                "batchId": 1175029,
-                "retailerId": "9620",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "tags": [
                   ";#Time of use;#",
                   "AGLMKTRE0025087",
                   "TOU_INT"
                 ],
-                "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "AGL",
-                "planId": "AGL1067291MRE2",
-                "retailerCode": "AGL",
-                "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "tariffType": "TOU"
               },
               "planId": "AGL1067291MRE2",
               "postcodes": {
@@ -8701,7 +8703,6 @@
           "main_api_response": {
             "planId": "AGL1067299MRE2",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -8841,13 +8842,14 @@
                   ]
                 }
               ],
-              "planName": "Residential Solar Savers - 3rd Party",
-              "retailerId": "9620",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "AGL",
               "planId": "AGL1067299MRE2",
-              "retailerCode": "AGL"
+              "planName": "Residential Solar Savers - 3rd Party",
+              "retailerCode": "AGL",
+              "retailerId": "9620",
+              "retailerName": "AGL",
+              "tariffType": "TOU"
             },
             "planType": "E#R#AGL1067299MRE2",
             "postcode": 5097,
@@ -8912,8 +8914,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "M",
-                "tariffType": "TOU",
+                "batchId": 1175029,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -9124,30 +9125,32 @@
                     "isFixed": false
                   }
                 ],
+                "customerType": "R",
+                "distributor": "SA Power Networks",
+                "effectiveDate": "2026-10-01",
+                "expiryDate": "2026-12-09",
+                "fuelType": "E",
+                "genAvailable": true,
+                "planId": "AGL1067299MRE2",
                 "planName": "Residential Solar Savers - 3rd Party",
                 "planStatus": "PUBLISHED",
+                "planType": "M",
+                "retailerCode": "AGL",
+                "retailerId": "9620",
+                "retailerName": "AGL",
+                "state": "SA",
                 "supplyArea": [
                   {
                     "name": "SA Power Networks",
                     "id": "42"
                   }
                 ],
-                "batchId": 1175029,
-                "retailerId": "9620",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "tags": [
                   ";#Time of use;#",
                   "AGLMKTRE0024013",
                   "TOU_INT"
                 ],
-                "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "AGL",
-                "planId": "AGL1067299MRE2",
-                "retailerCode": "AGL",
-                "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "tariffType": "TOU"
               },
               "planId": "AGL1067299MRE2",
               "postcodes": {
