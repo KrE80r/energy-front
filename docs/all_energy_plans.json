@@ -58788,7 +58788,6 @@
           "main_api_response": {
             "planId": "LUM1002053SRE5",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -58891,19 +58890,20 @@
                   ]
                 }
               ],
-              "planName": "Standing Offer Flat Rate",
-              "retailerId": "9643",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "Lumo Energy (SA)",
-              "planId": "LUM1002053SRE5",
-              "retailerCode": "LUM",
               "meteringCost": [
                 {
                   "name": "Metering Cost",
                   "min": "U"
                 }
-              ]
+              ],
+              "planId": "LUM1002053SRE5",
+              "planName": "Standing Offer Flat Rate",
+              "retailerCode": "LUM",
+              "retailerId": "9643",
+              "retailerName": "Lumo Energy (SA)",
+              "tariffType": "TOU"
             },
             "planType": "E#R#LUM1002053SRE5",
             "postcode": 5097,
@@ -58968,9 +58968,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "S",
-                "tariffType": "TOU",
-                "planRef": "RTOU",
+                "batchId": 1219126,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -59130,32 +59128,35 @@
                     "isFixed": false
                   }
                 ],
-                "planName": "Standing Offer Flat Rate",
-                "planStatus": "PUBLISHED",
-                "supplyArea": [
-                  {
-                    "name": "SA Power Networks",
-                    "id": "42"
-                  }
-                ],
-                "batchId": 1219126,
-                "retailerId": "9643",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Lumo Energy (SA)",
-                "planId": "LUM1002053SRE5",
-                "retailerCode": "LUM",
-                "state": "SA",
+                "distributor": "SA Power Networks",
                 "effectiveDate": "2026-11-17",
+                "expiryDate": "2026-12-15",
+                "fuelType": "E",
+                "genAvailable": true,
                 "meteringCost": [
                   {
                     "name": "Metering Cost",
                     "description": "Charges may vary, please contact us on 1300 11 58 66 for specific metering charges.",
                     "min": "U"
                   }
-                ]
+                ],
+                "planId": "LUM1002053SRE5",
+                "planName": "Standing Offer Flat Rate",
+                "planRef": "RTOU",
+                "planStatus": "PUBLISHED",
+                "planType": "S",
+                "retailerCode": "LUM",
+                "retailerId": "9643",
+                "retailerName": "Lumo Energy (SA)",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "name": "SA Power Networks",
+                    "id": "42"
+                  }
+                ],
+                "tariffType": "TOU"
               },
               "planId": "LUM1002053SRE5",
               "postcodes": {
@@ -59320,7 +59321,6 @@
           "main_api_response": {
             "planId": "LUM1116702SRE2",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -59441,19 +59441,20 @@
                   ]
                 }
               ],
-              "planName": "Solar Sharer Offer (Flexible Ref: TU)",
-              "retailerId": "9643",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "Lumo Energy (SA)",
-              "planId": "LUM1116702SRE2",
-              "retailerCode": "LUM",
               "meteringCost": [
                 {
                   "name": "Metering Cost",
                   "min": "U"
                 }
-              ]
+              ],
+              "planId": "LUM1116702SRE2",
+              "planName": "Solar Sharer Offer (Flexible Ref: TU)",
+              "retailerCode": "LUM",
+              "retailerId": "9643",
+              "retailerName": "Lumo Energy (SA)",
+              "tariffType": "TOU"
             },
             "planType": "E#R#LUM1116702SRE2",
             "postcode": 5097,
@@ -59518,9 +59519,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "S",
-                "tariffType": "TOU",
-                "planRef": "RTOU",
+                "batchId": 1162433,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -59714,32 +59713,35 @@
                     "isFixed": false
                   }
                 ],
-                "planName": "Solar Sharer Offer (Flexible Ref: TU)",
-                "planStatus": "PUBLISHED",
-                "supplyArea": [
-                  {
-                    "name": "SA Power Networks",
-                    "id": "42"
-                  }
-                ],
-                "batchId": 1162433,
-                "retailerId": "9643",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Lumo Energy (SA)",
-                "planId": "LUM1116702SRE2",
-                "retailerCode": "LUM",
-                "state": "SA",
+                "distributor": "SA Power Networks",
                 "effectiveDate": "2026-09-01",
+                "expiryDate": "2026-12-15",
+                "fuelType": "E",
+                "genAvailable": true,
                 "meteringCost": [
                   {
                     "name": "Metering Cost",
                     "description": "Charges may vary, please contact us on 1300 11 58 66 for specific metering charges.",
                     "min": "U"
                   }
-                ]
+                ],
+                "planId": "LUM1116702SRE2",
+                "planName": "Solar Sharer Offer (Flexible Ref: TU)",
+                "planRef": "RTOU",
+                "planStatus": "PUBLISHED",
+                "planType": "S",
+                "retailerCode": "LUM",
+                "retailerId": "9643",
+                "retailerName": "Lumo Energy (SA)",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "name": "SA Power Networks",
+                    "id": "42"
+                  }
+                ],
+                "tariffType": "TOU"
               },
               "planId": "LUM1116702SRE2",
               "postcodes": {
@@ -59904,7 +59906,6 @@
           "main_api_response": {
             "planId": "LUM1116704SRE2",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -60027,19 +60028,20 @@
                   ]
                 }
               ],
-              "planName": "Solar Sharer Offer (Flexible Ref: SR)",
-              "retailerId": "9643",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "Lumo Energy (SA)",
-              "planId": "LUM1116704SRE2",
-              "retailerCode": "LUM",
               "meteringCost": [
                 {
                   "name": "Metering Cost",
                   "min": "U"
                 }
-              ]
+              ],
+              "planId": "LUM1116704SRE2",
+              "planName": "Solar Sharer Offer (Flexible Ref: SR)",
+              "retailerCode": "LUM",
+              "retailerId": "9643",
+              "retailerName": "Lumo Energy (SA)",
+              "tariffType": "TOU"
             },
             "planType": "E#R#LUM1116704SRE2",
             "postcode": 5097,
@@ -60104,9 +60106,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "S",
-                "tariffType": "TOU",
-                "planRef": "RSR,QRSR,MRSR",
+                "batchId": 1162433,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -60302,32 +60302,35 @@
                     "isFixed": false
                   }
                 ],
-                "planName": "Solar Sharer Offer (Flexible Ref: SR)",
-                "planStatus": "PUBLISHED",
-                "supplyArea": [
-                  {
-                    "name": "SA Power Networks",
-                    "id": "42"
-                  }
-                ],
-                "batchId": 1162433,
-                "retailerId": "9643",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Lumo Energy (SA)",
-                "planId": "LUM1116704SRE2",
-                "retailerCode": "LUM",
-                "state": "SA",
+                "distributor": "SA Power Networks",
                 "effectiveDate": "2026-09-01",
+                "expiryDate": "2026-12-15",
+                "fuelType": "E",
+                "genAvailable": true,
                 "meteringCost": [
                   {
                     "name": "Metering Cost",
                     "description": "Charges may vary, please contact us on 1300 11 58 66 for specific metering charges.",
                     "min": "U"
                   }
-                ]
+                ],
+                "planId": "LUM1116704SRE2",
+                "planName": "Solar Sharer Offer (Flexible Ref: SR)",
+                "planRef": "RSR,QRSR,MRSR",
+                "planStatus": "PUBLISHED",
+                "planType": "S",
+                "retailerCode": "LUM",
+                "retailerId": "9643",
+                "retailerName": "Lumo Energy (SA)",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "name": "SA Power Networks",
+                    "id": "42"
+                  }
+                ],
+                "tariffType": "TOU"
               },
               "planId": "LUM1116704SRE2",
               "postcodes": {
@@ -60457,7 +60460,6 @@
           "main_api_response": {
             "planId": "LUM145166SRE17",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -60562,19 +60564,20 @@
                   ]
                 }
               ],
-              "planName": "Standing Offer",
-              "retailerId": "9643",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "Lumo Energy (SA)",
-              "planId": "LUM145166SRE17",
-              "retailerCode": "LUM",
               "meteringCost": [
                 {
                   "name": "Metering Cost",
                   "min": "U"
                 }
-              ]
+              ],
+              "planId": "LUM145166SRE17",
+              "planName": "Standing Offer",
+              "retailerCode": "LUM",
+              "retailerId": "9643",
+              "retailerName": "Lumo Energy (SA)",
+              "tariffType": "TOU"
             },
             "planType": "E#R#LUM145166SRE17",
             "postcode": 5097,
@@ -60639,9 +60642,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "S",
-                "tariffType": "TOU",
-                "planRef": "RTOU",
+                "batchId": 1219126,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -60803,32 +60804,35 @@
                     "isFixed": false
                   }
                 ],
-                "planName": "Standing Offer",
-                "planStatus": "PUBLISHED",
-                "supplyArea": [
-                  {
-                    "name": "SA Power Networks",
-                    "id": "42"
-                  }
-                ],
-                "batchId": 1219126,
-                "retailerId": "9643",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Lumo Energy (SA)",
-                "planId": "LUM145166SRE17",
-                "retailerCode": "LUM",
-                "state": "SA",
+                "distributor": "SA Power Networks",
                 "effectiveDate": "2026-11-17",
+                "expiryDate": "2026-12-15",
+                "fuelType": "E",
+                "genAvailable": true,
                 "meteringCost": [
                   {
                     "name": "Metering Cost",
                     "description": "Charges may vary, please contact us on 1300 11 58 66 for specific metering charges.",
                     "min": "U"
                   }
-                ]
+                ],
+                "planId": "LUM145166SRE17",
+                "planName": "Standing Offer",
+                "planRef": "RTOU",
+                "planStatus": "PUBLISHED",
+                "planType": "S",
+                "retailerCode": "LUM",
+                "retailerId": "9643",
+                "retailerName": "Lumo Energy (SA)",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "name": "SA Power Networks",
+                    "id": "42"
+                  }
+                ],
+                "tariffType": "TOU"
               },
               "planId": "LUM145166SRE17",
               "postcodes": {
@@ -60958,7 +60962,6 @@
           "main_api_response": {
             "planId": "LUM203103MRE23",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -61063,19 +61066,20 @@
                   ]
                 }
               ],
-              "planName": "Lumo Basic",
-              "retailerId": "9643",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "Lumo Energy (SA)",
-              "planId": "LUM203103MRE23",
-              "retailerCode": "LUM",
               "meteringCost": [
                 {
                   "name": "Metering Cost",
                   "min": "U"
                 }
-              ]
+              ],
+              "planId": "LUM203103MRE23",
+              "planName": "Lumo Basic",
+              "retailerCode": "LUM",
+              "retailerId": "9643",
+              "retailerName": "Lumo Energy (SA)",
+              "tariffType": "TOU"
             },
             "planType": "E#R#LUM203103MRE23",
             "postcode": 5097,
@@ -61140,9 +61144,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "M",
-                "tariffType": "TOU",
-                "planRef": "RTOU",
+                "batchId": 1219126,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -61305,32 +61307,35 @@
                     "isFixed": false
                   }
                 ],
-                "planName": "Lumo Basic",
-                "planStatus": "PUBLISHED",
-                "supplyArea": [
-                  {
-                    "name": "SA Power Networks",
-                    "id": "42"
-                  }
-                ],
-                "batchId": 1219126,
-                "retailerId": "9643",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Lumo Energy (SA)",
-                "planId": "LUM203103MRE23",
-                "retailerCode": "LUM",
-                "state": "SA",
+                "distributor": "SA Power Networks",
                 "effectiveDate": "2026-11-17",
+                "expiryDate": "2026-12-15",
+                "fuelType": "E",
+                "genAvailable": true,
                 "meteringCost": [
                   {
                     "name": "Metering Cost",
                     "description": "Charges may vary, please contact us on 1300 11 58 66 for specific metering charges.",
                     "min": "U"
                   }
-                ]
+                ],
+                "planId": "LUM203103MRE23",
+                "planName": "Lumo Basic",
+                "planRef": "RTOU",
+                "planStatus": "PUBLISHED",
+                "planType": "M",
+                "retailerCode": "LUM",
+                "retailerId": "9643",
+                "retailerName": "Lumo Energy (SA)",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "name": "SA Power Networks",
+                    "id": "42"
+                  }
+                ],
+                "tariffType": "TOU"
               },
               "planId": "LUM203103MRE23",
               "postcodes": {
@@ -90707,7 +90712,6 @@
           "main_api_response": {
             "planId": "RED1002058SRE5",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -90810,19 +90814,20 @@
                   ]
                 }
               ],
-              "planName": "Standing Offer Flat Rate",
-              "retailerId": "9634",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "Red Energy",
-              "planId": "RED1002058SRE5",
-              "retailerCode": "RED",
               "meteringCost": [
                 {
                   "name": "Metering Cost",
                   "min": "U"
                 }
-              ]
+              ],
+              "planId": "RED1002058SRE5",
+              "planName": "Standing Offer Flat Rate",
+              "retailerCode": "RED",
+              "retailerId": "9634",
+              "retailerName": "Red Energy",
+              "tariffType": "TOU"
             },
             "planType": "E#R#RED1002058SRE5",
             "postcode": 5097,
@@ -90887,9 +90892,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "S",
-                "tariffType": "TOU",
-                "planRef": "RTOU",
+                "batchId": 1219126,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -91049,32 +91052,35 @@
                     "isFixed": false
                   }
                 ],
-                "planName": "Standing Offer Flat Rate",
-                "planStatus": "PUBLISHED",
-                "supplyArea": [
-                  {
-                    "name": "SA Power Networks",
-                    "id": "42"
-                  }
-                ],
-                "batchId": 1219126,
-                "retailerId": "9634",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Red Energy",
-                "planId": "RED1002058SRE5",
-                "retailerCode": "RED",
-                "state": "SA",
+                "distributor": "SA Power Networks",
                 "effectiveDate": "2026-11-17",
+                "expiryDate": "2026-12-15",
+                "fuelType": "E",
+                "genAvailable": true,
                 "meteringCost": [
                   {
                     "name": "Metering Cost",
                     "description": "Charges may vary, please contact us on 131 806 for specific metering charges.",
                     "min": "U"
                   }
-                ]
+                ],
+                "planId": "RED1002058SRE5",
+                "planName": "Standing Offer Flat Rate",
+                "planRef": "RTOU",
+                "planStatus": "PUBLISHED",
+                "planType": "S",
+                "retailerCode": "RED",
+                "retailerId": "9634",
+                "retailerName": "Red Energy",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "name": "SA Power Networks",
+                    "id": "42"
+                  }
+                ],
+                "tariffType": "TOU"
               },
               "planId": "RED1002058SRE5",
               "postcodes": {
@@ -91239,7 +91245,6 @@
           "main_api_response": {
             "planId": "RED1116698SRE2",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -91362,19 +91367,20 @@
                   ]
                 }
               ],
-              "planName": "Solar Sharer Offer (Flexible Ref: SR)",
-              "retailerId": "9634",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "Red Energy",
-              "planId": "RED1116698SRE2",
-              "retailerCode": "RED",
               "meteringCost": [
                 {
                   "name": "Metering Cost",
                   "min": "U"
                 }
-              ]
+              ],
+              "planId": "RED1116698SRE2",
+              "planName": "Solar Sharer Offer (Flexible Ref: SR)",
+              "retailerCode": "RED",
+              "retailerId": "9634",
+              "retailerName": "Red Energy",
+              "tariffType": "TOU"
             },
             "planType": "E#R#RED1116698SRE2",
             "postcode": 5097,
@@ -91439,9 +91445,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "S",
-                "tariffType": "TOU",
-                "planRef": "RSR,QRSR,MRSR",
+                "batchId": 1162433,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -91637,32 +91641,35 @@
                     "isFixed": false
                   }
                 ],
-                "planName": "Solar Sharer Offer (Flexible Ref: SR)",
-                "planStatus": "PUBLISHED",
-                "supplyArea": [
-                  {
-                    "name": "SA Power Networks",
-                    "id": "42"
-                  }
-                ],
-                "batchId": 1162433,
-                "retailerId": "9634",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Red Energy",
-                "planId": "RED1116698SRE2",
-                "retailerCode": "RED",
-                "state": "SA",
+                "distributor": "SA Power Networks",
                 "effectiveDate": "2026-09-01",
+                "expiryDate": "2026-12-15",
+                "fuelType": "E",
+                "genAvailable": true,
                 "meteringCost": [
                   {
                     "name": "Metering Cost",
                     "description": "Charges may vary, please contact us on 131 806 for specific metering charges.",
                     "min": "U"
                   }
-                ]
+                ],
+                "planId": "RED1116698SRE2",
+                "planName": "Solar Sharer Offer (Flexible Ref: SR)",
+                "planRef": "RSR,QRSR,MRSR",
+                "planStatus": "PUBLISHED",
+                "planType": "S",
+                "retailerCode": "RED",
+                "retailerId": "9634",
+                "retailerName": "Red Energy",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "name": "SA Power Networks",
+                    "id": "42"
+                  }
+                ],
+                "tariffType": "TOU"
               },
               "planId": "RED1116698SRE2",
               "postcodes": {
@@ -91827,7 +91834,6 @@
           "main_api_response": {
             "planId": "RED1116701SRE2",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -91948,19 +91954,20 @@
                   ]
                 }
               ],
-              "planName": "Solar Sharer Offer (Flexible Ref: TU)",
-              "retailerId": "9634",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "Red Energy",
-              "planId": "RED1116701SRE2",
-              "retailerCode": "RED",
               "meteringCost": [
                 {
                   "name": "Metering Cost",
                   "min": "U"
                 }
-              ]
+              ],
+              "planId": "RED1116701SRE2",
+              "planName": "Solar Sharer Offer (Flexible Ref: TU)",
+              "retailerCode": "RED",
+              "retailerId": "9634",
+              "retailerName": "Red Energy",
+              "tariffType": "TOU"
             },
             "planType": "E#R#RED1116701SRE2",
             "postcode": 5097,
@@ -92025,9 +92032,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "S",
-                "tariffType": "TOU",
-                "planRef": "RTOU",
+                "batchId": 1162433,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -92221,32 +92226,35 @@
                     "isFixed": false
                   }
                 ],
-                "planName": "Solar Sharer Offer (Flexible Ref: TU)",
-                "planStatus": "PUBLISHED",
-                "supplyArea": [
-                  {
-                    "name": "SA Power Networks",
-                    "id": "42"
-                  }
-                ],
-                "batchId": 1162433,
-                "retailerId": "9634",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Red Energy",
-                "planId": "RED1116701SRE2",
-                "retailerCode": "RED",
-                "state": "SA",
+                "distributor": "SA Power Networks",
                 "effectiveDate": "2026-09-01",
+                "expiryDate": "2026-12-15",
+                "fuelType": "E",
+                "genAvailable": true,
                 "meteringCost": [
                   {
                     "name": "Metering Cost",
                     "description": "Charges may vary, please contact us on 131 806 for specific metering charges.",
                     "min": "U"
                   }
-                ]
+                ],
+                "planId": "RED1116701SRE2",
+                "planName": "Solar Sharer Offer (Flexible Ref: TU)",
+                "planRef": "RTOU",
+                "planStatus": "PUBLISHED",
+                "planType": "S",
+                "retailerCode": "RED",
+                "retailerId": "9634",
+                "retailerName": "Red Energy",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "name": "SA Power Networks",
+                    "id": "42"
+                  }
+                ],
+                "tariffType": "TOU"
               },
               "planId": "RED1116701SRE2",
               "postcodes": {
@@ -92376,7 +92384,6 @@
           "main_api_response": {
             "planId": "RED145170SRE16",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -92481,19 +92488,20 @@
                   ]
                 }
               ],
-              "planName": "Standing Offer",
-              "retailerId": "9634",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "Red Energy",
-              "planId": "RED145170SRE16",
-              "retailerCode": "RED",
               "meteringCost": [
                 {
                   "name": "Metering Cost",
                   "min": "U"
                 }
-              ]
+              ],
+              "planId": "RED145170SRE16",
+              "planName": "Standing Offer",
+              "retailerCode": "RED",
+              "retailerId": "9634",
+              "retailerName": "Red Energy",
+              "tariffType": "TOU"
             },
             "planType": "E#R#RED145170SRE16",
             "postcode": 5097,
@@ -92558,9 +92566,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "S",
-                "tariffType": "TOU",
-                "planRef": "RTOU",
+                "batchId": 1219126,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -92722,32 +92728,35 @@
                     "isFixed": false
                   }
                 ],
-                "planName": "Standing Offer",
-                "planStatus": "PUBLISHED",
-                "supplyArea": [
-                  {
-                    "name": "SA Power Networks",
-                    "id": "42"
-                  }
-                ],
-                "batchId": 1219126,
-                "retailerId": "9634",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Red Energy",
-                "planId": "RED145170SRE16",
-                "retailerCode": "RED",
-                "state": "SA",
+                "distributor": "SA Power Networks",
                 "effectiveDate": "2026-11-17",
+                "expiryDate": "2026-12-15",
+                "fuelType": "E",
+                "genAvailable": true,
                 "meteringCost": [
                   {
                     "name": "Metering Cost",
                     "description": "Charges may vary, please contact us on 131 806 for specific metering charges.",
                     "min": "U"
                   }
-                ]
+                ],
+                "planId": "RED145170SRE16",
+                "planName": "Standing Offer",
+                "planRef": "RTOU",
+                "planStatus": "PUBLISHED",
+                "planType": "S",
+                "retailerCode": "RED",
+                "retailerId": "9634",
+                "retailerName": "Red Energy",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "name": "SA Power Networks",
+                    "id": "42"
+                  }
+                ],
+                "tariffType": "TOU"
               },
               "planId": "RED145170SRE16",
               "postcodes": {
@@ -95055,7 +95064,6 @@
           "main_api_response": {
             "planId": "RED552712MRE16",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -95170,19 +95178,20 @@
                   ]
                 }
               ],
-              "planName": "Red BCNA",
-              "retailerId": "9634",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "Red Energy",
-              "planId": "RED552712MRE16",
-              "retailerCode": "RED",
               "meteringCost": [
                 {
                   "name": "Metering Cost",
                   "min": "U"
                 }
-              ]
+              ],
+              "planId": "RED552712MRE16",
+              "planName": "Red BCNA",
+              "retailerCode": "RED",
+              "retailerId": "9634",
+              "retailerName": "Red Energy",
+              "tariffType": "TOU"
             },
             "planType": "E#R#RED552712MRE16",
             "postcode": 5097,
@@ -95247,9 +95256,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "M",
-                "tariffType": "TOU",
-                "planRef": "RTOU",
+                "batchId": 1219126,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -95431,32 +95438,35 @@
                     "isFixed": false
                   }
                 ],
-                "planName": "Red BCNA",
-                "planStatus": "PUBLISHED",
-                "supplyArea": [
-                  {
-                    "name": "SA Power Networks",
-                    "id": "42"
-                  }
-                ],
-                "batchId": 1219126,
-                "retailerId": "9634",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Red Energy",
-                "planId": "RED552712MRE16",
-                "retailerCode": "RED",
-                "state": "SA",
+                "distributor": "SA Power Networks",
                 "effectiveDate": "2026-11-17",
+                "expiryDate": "2026-12-15",
+                "fuelType": "E",
+                "genAvailable": true,
                 "meteringCost": [
                   {
                     "name": "Metering Cost",
                     "description": "Charges may vary, please contact us on 131 806 for specific metering charges.",
                     "min": "U"
                   }
-                ]
+                ],
+                "planId": "RED552712MRE16",
+                "planName": "Red BCNA",
+                "planRef": "RTOU",
+                "planStatus": "PUBLISHED",
+                "planType": "M",
+                "retailerCode": "RED",
+                "retailerId": "9634",
+                "retailerName": "Red Energy",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "name": "SA Power Networks",
+                    "id": "42"
+                  }
+                ],
+                "tariffType": "TOU"
               },
               "planId": "RED552712MRE16",
               "postcodes": {
