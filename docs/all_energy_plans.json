@@ -2,7 +2,7 @@
   "metadata": {
     "postcode": "5097",
     "total_plans": 175,
-    "filtered_out": 415,
+    "filtered_out": 418,
     "extraction_date": "2025-06-26",
     "tou_count": 175,
     "sr_count": 0,
@@ -2253,7 +2253,7 @@
         }
       },
       {
-        "plan_id": "AGL1067263SRE3",
+        "plan_id": "AGL1067263SRE4",
         "plan_name": "Residential Standing Offer - No Exit Fee",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -2368,7 +2368,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1067263SRE3",
+            "planId": "AGL1067263SRE4",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -2502,10 +2502,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1067263SRE3",
+              "planId": "AGL1067263SRE4",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1067263SRE3",
+            "planType": "E#R#AGL1067263SRE4",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -2739,7 +2739,7 @@
                     ],
                     "onExpiry": "Your market contract is ongoing. From time to time, AGL reviews its offers and this offer will be reviewed with consideration to AGL's generally available market offers",
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au. AGL's standard retail contract rates are updated periodically on agl.com.au/src. For solar customers, discounts are applied before solar credits are applied.",
+                    "terms": "This offer applies to customers with an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au. AGL's standard retail contract rates are updated periodically on agl.com.au/src. For solar customers, discounts are applied before solar credits are applied.",
                     "timeDefinition": "LOCAL",
                     "billFrequency": [
                       {
@@ -2774,7 +2774,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1221878,
+                "batchId": 1225948,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -2786,12 +2786,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1067263SRE3",
+                "planId": "AGL1067263SRE4",
                 "retailerCode": "AGL",
                 "state": "SA",
                 "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1067263SRE3",
+              "planId": "AGL1067263SRE4",
               "postcodes": {
                 "5097": 1
               }
@@ -2807,7 +2807,7 @@
         }
       },
       {
-        "plan_id": "AGL1067270MRE2",
+        "plan_id": "AGL1067270MRE3",
         "plan_name": "Residential Smart Saver - Velocity (No Exit Fee)",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -2922,7 +2922,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1067270MRE2",
+            "planId": "AGL1067270MRE3",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -2933,6 +2933,7 @@
                     {
                       "tariffUType": "singleTariff",
                       "scheme": "OTHER",
+                      "rate": 1,
                       "singleTariffRates": [
                         {
                           "unitPrice": 1,
@@ -2940,7 +2941,6 @@
                           "rebate": true
                         }
                       ],
-                      "rate": 1,
                       "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
                       "type": "R",
                       "singleTariffPeriod": "P1Y"
@@ -2948,14 +2948,14 @@
                     {
                       "tariffUType": "singleTariff",
                       "scheme": "PREMIUM",
+                      "rate": 44,
                       "singleTariffRates": [
                         {
                           "unitPrice": 44,
-                          "rebate": true,
-                          "measureUnit": "KWH"
+                          "measureUnit": "KWH",
+                          "rebate": true
                         }
                       ],
-                      "rate": 44,
                       "displayName": "Solar bonus scheme - Premium FiT",
                       "type": "G",
                       "singleTariffPeriod": "P1Y"
@@ -3069,10 +3069,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1067270MRE2",
+              "planId": "AGL1067270MRE3",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1067270MRE2",
+            "planType": "E#R#AGL1067270MRE3",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -3146,6 +3146,7 @@
                       {
                         "tariffUType": "singleTariff",
                         "scheme": "OTHER",
+                        "rate": 1,
                         "singleTariffRates": [
                           {
                             "unitPrice": 1,
@@ -3153,7 +3154,6 @@
                             "rebate": true
                           }
                         ],
-                        "rate": 1,
                         "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
                         "description": "AGL Retailer Feed-in Tariff (exc GST if any)",
                         "type": "R",
@@ -3162,14 +3162,14 @@
                       {
                         "tariffUType": "singleTariff",
                         "scheme": "PREMIUM",
+                        "rate": 44,
                         "singleTariffRates": [
                           {
                             "unitPrice": 44,
-                            "rebate": true,
-                            "measureUnit": "KWH"
+                            "measureUnit": "KWH",
+                            "rebate": true
                           }
                         ],
-                        "rate": 44,
                         "displayName": "Solar bonus scheme - Premium FiT",
                         "description": "Solar bonus scheme - Premium FiT",
                         "type": "G",
@@ -3286,17 +3286,17 @@
                             ]
                           }
                         ],
-                        "endDate": "2021-06-30",
                         "blockPeriod": "P1Y",
+                        "endDate": "2021-06-30",
                         "dailySupplyCharge": 155.49,
                         "startDate": "2020-07-01"
                       }
                     ],
-                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. a Solar Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
+                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
                     "greenCharge": [
                       {
-                        "name": "Green Power Charge",
                         "chargeType": "A",
+                        "name": "Green Power Charge",
                         "description": "For 1.1c /kWh inc. GST we ensure energy equal to 100% of your usage will be fed into the grid from Accredited GreenPower generators.",
                         "option": [
                           {
@@ -3314,14 +3314,8 @@
                       }
                     ],
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
+                    "terms": "This offer applies to customers with an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
                     "timeDefinition": "LOCAL",
-                    "meterType": [
-                      "Type 4",
-                      "Type 4a",
-                      "Type 5",
-                      "Type 6"
-                    ],
                     "billFrequency": [
                       {
                         "number": 3,
@@ -3331,6 +3325,12 @@
                         "number": 1,
                         "period": "M"
                       }
+                    ],
+                    "meterType": [
+                      "Type 4",
+                      "Type 4a",
+                      "Type 5",
+                      "Type 6"
                     ],
                     "paymentOption": [
                       "P",
@@ -3356,7 +3356,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1189243,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -3368,12 +3368,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1067270MRE2",
+                "planId": "AGL1067270MRE3",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1067270MRE2",
+              "planId": "AGL1067270MRE3",
               "postcodes": {
                 "5097": 1
               }
@@ -3389,7 +3389,7 @@
         }
       },
       {
-        "plan_id": "AGL1067271MRE3",
+        "plan_id": "AGL1067271MRE4",
         "plan_name": "Residential Smart Saver - BP Fuel New To AGL",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -3504,7 +3504,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1067271MRE3",
+            "planId": "AGL1067271MRE4",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -3659,10 +3659,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1067271MRE3",
+              "planId": "AGL1067271MRE4",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1067271MRE3",
+            "planType": "E#R#AGL1067271MRE4",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -3882,7 +3882,7 @@
                         "startDate": "2020-07-01"
                       }
                     ],
-                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. a Solar Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
+                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
                     "greenCharge": [
                       {
                         "chargeType": "A",
@@ -3908,7 +3908,7 @@
                       }
                     ],
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
+                    "terms": "This offer applies to customers with an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
                     "timeDefinition": "LOCAL",
                     "billFrequency": [
                       {
@@ -3955,7 +3955,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1217448,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -3967,12 +3967,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1067271MRE3",
+                "planId": "AGL1067271MRE4",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-11-10"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1067271MRE3",
+              "planId": "AGL1067271MRE4",
               "postcodes": {
                 "5097": 1
               }
@@ -3988,7 +3988,7 @@
         }
       },
       {
-        "plan_id": "AGL1067275MRE3",
+        "plan_id": "AGL1067275MRE4",
         "plan_name": "Residential Smart Saver - Westpac New to AGL",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -4103,7 +4103,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1067275MRE3",
+            "planId": "AGL1067275MRE4",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -4258,10 +4258,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1067275MRE3",
+              "planId": "AGL1067275MRE4",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1067275MRE3",
+            "planType": "E#R#AGL1067275MRE4",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -4481,7 +4481,7 @@
                         "startDate": "2020-07-01"
                       }
                     ],
-                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. a Solar Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
+                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
                     "greenCharge": [
                       {
                         "chargeType": "A",
@@ -4507,7 +4507,7 @@
                       }
                     ],
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
+                    "terms": "This offer applies to customers with an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
                     "timeDefinition": "LOCAL",
                     "billFrequency": [
                       {
@@ -4554,7 +4554,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1217448,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -4566,12 +4566,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1067275MRE3",
+                "planId": "AGL1067275MRE4",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-11-10"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1067275MRE3",
+              "planId": "AGL1067275MRE4",
               "postcodes": {
                 "5097": 1
               }
@@ -5179,7 +5179,7 @@
         }
       },
       {
-        "plan_id": "AGL1067281MRE2",
+        "plan_id": "AGL1067281MRE3",
         "plan_name": "Residential Smart Saver (No Exit Fee)",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -5294,7 +5294,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1067281MRE2",
+            "planId": "AGL1067281MRE3",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -5305,6 +5305,7 @@
                     {
                       "tariffUType": "singleTariff",
                       "scheme": "OTHER",
+                      "rate": 1,
                       "singleTariffRates": [
                         {
                           "unitPrice": 1,
@@ -5312,7 +5313,6 @@
                           "rebate": true
                         }
                       ],
-                      "rate": 1,
                       "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
                       "type": "R",
                       "singleTariffPeriod": "P1Y"
@@ -5320,14 +5320,14 @@
                     {
                       "tariffUType": "singleTariff",
                       "scheme": "PREMIUM",
+                      "rate": 44,
                       "singleTariffRates": [
                         {
                           "unitPrice": 44,
-                          "rebate": true,
-                          "measureUnit": "KWH"
+                          "measureUnit": "KWH",
+                          "rebate": true
                         }
                       ],
-                      "rate": 44,
                       "displayName": "Solar bonus scheme - Premium FiT",
                       "type": "G",
                       "singleTariffPeriod": "P1Y"
@@ -5429,10 +5429,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1067281MRE2",
+              "planId": "AGL1067281MRE3",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1067281MRE2",
+            "planType": "E#R#AGL1067281MRE3",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -5506,6 +5506,7 @@
                       {
                         "tariffUType": "singleTariff",
                         "scheme": "OTHER",
+                        "rate": 1,
                         "singleTariffRates": [
                           {
                             "unitPrice": 1,
@@ -5513,7 +5514,6 @@
                             "rebate": true
                           }
                         ],
-                        "rate": 1,
                         "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
                         "description": "AGL Retailer Feed-in Tariff (exc GST if any)",
                         "type": "R",
@@ -5522,14 +5522,14 @@
                       {
                         "tariffUType": "singleTariff",
                         "scheme": "PREMIUM",
+                        "rate": 44,
                         "singleTariffRates": [
                           {
                             "unitPrice": 44,
-                            "rebate": true,
-                            "measureUnit": "KWH"
+                            "measureUnit": "KWH",
+                            "rebate": true
                           }
                         ],
-                        "rate": 44,
                         "displayName": "Solar bonus scheme - Premium FiT",
                         "description": "Solar bonus scheme - Premium FiT",
                         "type": "G",
@@ -5646,13 +5646,13 @@
                             ]
                           }
                         ],
-                        "endDate": "2021-06-30",
                         "blockPeriod": "P1Y",
+                        "endDate": "2021-06-30",
                         "dailySupplyCharge": 155.49,
                         "startDate": "2020-07-01"
                       }
                     ],
-                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. a Solar Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
+                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
                     "greenCharge": [
                       {
                         "chargeType": "A",
@@ -5668,14 +5668,8 @@
                     ],
                     "onExpiry": "Your market contract is ongoing. From time to time, AGL reviews its offers and this offer will be reviewed with consideration to AGL's generally available market offers",
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
+                    "terms": "This offer applies to customers with an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
                     "timeDefinition": "LOCAL",
-                    "meterType": [
-                      "Type 4",
-                      "Type 4a",
-                      "Type 5",
-                      "Type 6"
-                    ],
                     "billFrequency": [
                       {
                         "number": 3,
@@ -5685,6 +5679,12 @@
                         "number": 1,
                         "period": "M"
                       }
+                    ],
+                    "meterType": [
+                      "Type 4",
+                      "Type 4a",
+                      "Type 5",
+                      "Type 6"
                     ],
                     "paymentOption": [
                       "P",
@@ -5703,7 +5703,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1189243,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -5715,12 +5715,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1067281MRE2",
+                "planId": "AGL1067281MRE3",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1067281MRE2",
+              "planId": "AGL1067281MRE3",
               "postcodes": {
                 "5097": 1
               }
@@ -5736,7 +5736,7 @@
         }
       },
       {
-        "plan_id": "AGL1067284MRE2",
+        "plan_id": "AGL1067284MRE3",
         "plan_name": "Residential Solar Savers (No Exit Fee)",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -5851,7 +5851,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1067284MRE2",
+            "planId": "AGL1067284MRE3",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -5865,8 +5865,8 @@
                       "rate": 8,
                       "singleTariffRates": [
                         {
-                          "volume": 8,
                           "unitPrice": 8,
+                          "volume": 8,
                           "measureUnit": "KWH",
                           "rebate": true
                         }
@@ -5878,14 +5878,14 @@
                     {
                       "tariffUType": "singleTariff",
                       "scheme": "OTHER",
+                      "rate": 1,
                       "singleTariffRates": [
                         {
                           "unitPrice": 1,
-                          "rebate": true,
-                          "measureUnit": "KWH"
+                          "measureUnit": "KWH",
+                          "rebate": true
                         }
                       ],
-                      "rate": 1,
                       "displayName": "After the first 8 kWh",
                       "type": "R",
                       "singleTariffPeriod": "P1Y"
@@ -5993,10 +5993,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1067284MRE2",
+              "planId": "AGL1067284MRE3",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1067284MRE2",
+            "planType": "E#R#AGL1067284MRE3",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -6065,6 +6065,7 @@
                   {
                     "benefitPeriod": "Ongoing",
                     "pricingModel": "TOU",
+                    "coolingOffDays": 10,
                     "solarFit": [
                       {
                         "tariffUType": "singleTariff",
@@ -6072,8 +6073,8 @@
                         "rate": 8,
                         "singleTariffRates": [
                           {
-                            "volume": 8,
                             "unitPrice": 8,
+                            "volume": 8,
                             "measureUnit": "KWH",
                             "rebate": true
                           }
@@ -6086,21 +6087,20 @@
                       {
                         "tariffUType": "singleTariff",
                         "scheme": "OTHER",
+                        "rate": 1,
                         "singleTariffRates": [
                           {
                             "unitPrice": 1,
-                            "rebate": true,
-                            "measureUnit": "KWH"
+                            "measureUnit": "KWH",
+                            "rebate": true
                           }
                         ],
-                        "rate": 1,
                         "displayName": "After the first 8 kWh",
                         "description": "AGL Retailer Feed-in Tariff Thereafter (>8kWh per day)",
                         "type": "R",
                         "singleTariffPeriod": "P1Y"
                       }
                     ],
-                    "coolingOffDays": 10,
                     "additionalFeeInformation": "Additional fees and charges may apply. Please see the AGL fee schedules at agl.com.au/fees",
                     "fee": [
                       {
@@ -6217,12 +6217,11 @@
                         "startDate": "2020-07-01"
                       }
                     ],
-                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. a Solar Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
-                    "onExpiry": "Your market contract is ongoing. From time to time, AGL reviews its offers and this offer will be reviewed with consideration to AGL's generally available market offers",
+                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
                     "greenCharge": [
                       {
-                        "name": "Green Power Charge",
                         "chargeType": "A",
+                        "name": "Green Power Charge",
                         "description": "For 1.1c /kWh inc. GST we ensure energy equal to 100% of your usage will be fed into the grid from Accredited GreenPower generators.",
                         "option": [
                           {
@@ -6232,15 +6231,10 @@
                         ]
                       }
                     ],
+                    "onExpiry": "Your market contract is ongoing. From time to time, AGL reviews its offers and this offer will be reviewed with consideration to AGL's generally available market offers",
                     "fuelType": "E",
-                    "terms": "Offer applies to customers with an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the T&Cs applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au. AGL's standard retail contract rates are updated periodically on agl.com.au/src. For solar customers, discounts are applied before solar credits are applied.",
+                    "terms": "Offer applies to customers with an applicable network tariff. For feed-in tariff eligibility, or for further information about the T&Cs applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au. AGL's standard retail contract rates are updated periodically on agl.com.au/src. For solar customers, discounts are applied before solar credits are applied.",
                     "timeDefinition": "LOCAL",
-                    "meterType": [
-                      "Type 4",
-                      "Type 4a",
-                      "Type 5",
-                      "Type 6"
-                    ],
                     "billFrequency": [
                       {
                         "number": 3,
@@ -6250,6 +6244,12 @@
                         "number": 1,
                         "period": "M"
                       }
+                    ],
+                    "meterType": [
+                      "Type 4",
+                      "Type 4a",
+                      "Type 5",
+                      "Type 6"
                     ],
                     "paymentOption": [
                       "P",
@@ -6274,7 +6274,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1189243,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -6286,12 +6286,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1067284MRE2",
+                "planId": "AGL1067284MRE3",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1067284MRE2",
+              "planId": "AGL1067284MRE3",
               "postcodes": {
                 "5097": 1
               }
@@ -6307,7 +6307,7 @@
         }
       },
       {
-        "plan_id": "AGL1067286MRE2",
+        "plan_id": "AGL1067286MRE3",
         "plan_name": "Residential Smart Saver - BP Fuel",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -6422,7 +6422,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1067286MRE2",
+            "planId": "AGL1067286MRE3",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -6437,8 +6437,8 @@
                       "singleTariffRates": [
                         {
                           "unitPrice": 1,
-                          "rebate": true,
-                          "measureUnit": "KWH"
+                          "measureUnit": "KWH",
+                          "rebate": true
                         }
                       ],
                       "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
@@ -6448,14 +6448,14 @@
                     {
                       "tariffUType": "singleTariff",
                       "scheme": "PREMIUM",
+                      "rate": 44,
                       "singleTariffRates": [
                         {
                           "unitPrice": 44,
-                          "rebate": true,
-                          "measureUnit": "KWH"
+                          "measureUnit": "KWH",
+                          "rebate": true
                         }
                       ],
-                      "rate": 44,
                       "displayName": "Solar bonus scheme - Premium FiT",
                       "type": "G",
                       "singleTariffPeriod": "P1Y"
@@ -6569,10 +6569,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1067286MRE2",
+              "planId": "AGL1067286MRE3",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1067286MRE2",
+            "planType": "E#R#AGL1067286MRE3",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -6641,6 +6641,7 @@
                   {
                     "benefitPeriod": "Ongoing",
                     "pricingModel": "TOU",
+                    "coolingOffDays": 10,
                     "solarFit": [
                       {
                         "tariffUType": "singleTariff",
@@ -6649,8 +6650,8 @@
                         "singleTariffRates": [
                           {
                             "unitPrice": 1,
-                            "rebate": true,
-                            "measureUnit": "KWH"
+                            "measureUnit": "KWH",
+                            "rebate": true
                           }
                         ],
                         "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
@@ -6661,21 +6662,20 @@
                       {
                         "tariffUType": "singleTariff",
                         "scheme": "PREMIUM",
+                        "rate": 44,
                         "singleTariffRates": [
                           {
                             "unitPrice": 44,
-                            "rebate": true,
-                            "measureUnit": "KWH"
+                            "measureUnit": "KWH",
+                            "rebate": true
                           }
                         ],
-                        "rate": 44,
                         "displayName": "Solar bonus scheme - Premium FiT",
                         "description": "Solar bonus scheme - Premium FiT",
                         "type": "G",
                         "singleTariffPeriod": "P1Y"
                       }
                     ],
-                    "coolingOffDays": 10,
                     "additionalFeeInformation": "Additional fees and charges may apply. Please see the AGL fee schedules at agl.com.au/fees",
                     "fee": [
                       {
@@ -6786,17 +6786,17 @@
                             ]
                           }
                         ],
-                        "endDate": "2021-06-30",
                         "blockPeriod": "P1Y",
+                        "endDate": "2021-06-30",
                         "dailySupplyCharge": 155.49,
                         "startDate": "2020-07-01"
                       }
                     ],
-                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. a Solar Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
+                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
                     "greenCharge": [
                       {
-                        "name": "Green Power Charge",
                         "chargeType": "A",
+                        "name": "Green Power Charge",
                         "description": "For 1.1c /kWh inc. GST we ensure energy equal to 100% of your usage will be fed into the grid from Accredited GreenPower generators.",
                         "option": [
                           {
@@ -6814,14 +6814,8 @@
                       }
                     ],
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
+                    "terms": "This offer applies to customers with an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
                     "timeDefinition": "LOCAL",
-                    "meterType": [
-                      "Type 4",
-                      "Type 4a",
-                      "Type 5",
-                      "Type 6"
-                    ],
                     "billFrequency": [
                       {
                         "number": 3,
@@ -6831,6 +6825,12 @@
                         "number": 1,
                         "period": "M"
                       }
+                    ],
+                    "meterType": [
+                      "Type 4",
+                      "Type 4a",
+                      "Type 5",
+                      "Type 6"
                     ],
                     "paymentOption": [
                       "P",
@@ -6856,7 +6856,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1189243,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -6868,12 +6868,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1067286MRE2",
+                "planId": "AGL1067286MRE3",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1067286MRE2",
+              "planId": "AGL1067286MRE3",
               "postcodes": {
                 "5097": 1
               }
@@ -6889,7 +6889,7 @@
         }
       },
       {
-        "plan_id": "AGL1067288MRE2",
+        "plan_id": "AGL1067288MRE3",
         "plan_name": "Residential Smart Saver - Westpac (No Exit Fee)",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -7004,13 +7004,13 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1067288MRE2",
+            "planId": "AGL1067288MRE3",
             "planData": {
               "tariffType": "TOU",
               "contract": [
                 {
-                  "pricingModel": "TOU",
                   "benefitPeriod": "Ongoing",
+                  "pricingModel": "TOU",
                   "solarFit": [
                     {
                       "tariffUType": "singleTariff",
@@ -7019,8 +7019,8 @@
                       "singleTariffRates": [
                         {
                           "unitPrice": 1,
-                          "rebate": true,
-                          "measureUnit": "KWH"
+                          "measureUnit": "KWH",
+                          "rebate": true
                         }
                       ],
                       "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
@@ -7030,6 +7030,7 @@
                     {
                       "tariffUType": "singleTariff",
                       "scheme": "PREMIUM",
+                      "rate": 44,
                       "singleTariffRates": [
                         {
                           "unitPrice": 44,
@@ -7037,7 +7038,6 @@
                           "rebate": true
                         }
                       ],
-                      "rate": 44,
                       "displayName": "Solar bonus scheme - Premium FiT",
                       "type": "G",
                       "singleTariffPeriod": "P1Y"
@@ -7151,10 +7151,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1067288MRE2",
+              "planId": "AGL1067288MRE3",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1067288MRE2",
+            "planType": "E#R#AGL1067288MRE3",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -7221,8 +7221,8 @@
                 "tariffType": "TOU",
                 "contract": [
                   {
-                    "pricingModel": "TOU",
                     "benefitPeriod": "Ongoing",
+                    "pricingModel": "TOU",
                     "coolingOffDays": 10,
                     "solarFit": [
                       {
@@ -7232,8 +7232,8 @@
                         "singleTariffRates": [
                           {
                             "unitPrice": 1,
-                            "rebate": true,
-                            "measureUnit": "KWH"
+                            "measureUnit": "KWH",
+                            "rebate": true
                           }
                         ],
                         "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
@@ -7244,6 +7244,7 @@
                       {
                         "tariffUType": "singleTariff",
                         "scheme": "PREMIUM",
+                        "rate": 44,
                         "singleTariffRates": [
                           {
                             "unitPrice": 44,
@@ -7251,7 +7252,6 @@
                             "rebate": true
                           }
                         ],
-                        "rate": 44,
                         "displayName": "Solar bonus scheme - Premium FiT",
                         "description": "Solar bonus scheme - Premium FiT",
                         "type": "G",
@@ -7370,16 +7370,15 @@
                         ],
                         "blockPeriod": "P1Y",
                         "endDate": "2021-06-30",
-                        "startDate": "2020-07-01",
-                        "dailySupplyCharge": 155.49
+                        "dailySupplyCharge": 155.49,
+                        "startDate": "2020-07-01"
                       }
                     ],
-                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. a Solar Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
-                    "onExpiry": "Your market contract is ongoing. From time to time, AGL reviews its offers and this offer will be reviewed with consideration to AGL's generally available market offers",
+                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
                     "greenCharge": [
                       {
-                        "name": "Green Power Charge",
                         "chargeType": "A",
+                        "name": "Green Power Charge",
                         "description": "For 1.1c /kWh inc. GST we ensure energy equal to 100% of your usage will be fed into the grid from Accredited GreenPower generators.",
                         "option": [
                           {
@@ -7389,6 +7388,7 @@
                         ]
                       }
                     ],
+                    "onExpiry": "Your market contract is ongoing. From time to time, AGL reviews its offers and this offer will be reviewed with consideration to AGL's generally available market offers",
                     "incentive": [
                       {
                         "name": "Bonus $50 Digital Mastercard",
@@ -7396,14 +7396,8 @@
                       }
                     ],
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
+                    "terms": "This offer applies to customers with an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
                     "timeDefinition": "LOCAL",
-                    "meterType": [
-                      "Type 4",
-                      "Type 4a",
-                      "Type 5",
-                      "Type 6"
-                    ],
                     "billFrequency": [
                       {
                         "number": 3,
@@ -7413,6 +7407,12 @@
                         "number": 1,
                         "period": "M"
                       }
+                    ],
+                    "meterType": [
+                      "Type 4",
+                      "Type 4a",
+                      "Type 5",
+                      "Type 6"
                     ],
                     "paymentOption": [
                       "P",
@@ -7438,7 +7438,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1189243,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -7450,12 +7450,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1067288MRE2",
+                "planId": "AGL1067288MRE3",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1067288MRE2",
+              "planId": "AGL1067288MRE3",
               "postcodes": {
                 "5097": 1
               }
@@ -8042,7 +8042,7 @@
         }
       },
       {
-        "plan_id": "AGL1067296MRE3",
+        "plan_id": "AGL1067296MRE4",
         "plan_name": "Residential Seniors (No Exit Fee)",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -8151,25 +8151,25 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1067296MRE3",
+            "planId": "AGL1067296MRE4",
             "planData": {
               "tariffType": "TOU",
               "contract": [
                 {
-                  "pricingModel": "TOU",
                   "benefitPeriod": "Ongoing",
+                  "pricingModel": "TOU",
                   "solarFit": [
                     {
                       "tariffUType": "singleTariff",
                       "scheme": "OTHER",
+                      "rate": 1,
                       "singleTariffRates": [
                         {
                           "unitPrice": 1,
-                          "rebate": true,
-                          "measureUnit": "KWH"
+                          "measureUnit": "KWH",
+                          "rebate": true
                         }
                       ],
-                      "rate": 1,
                       "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
                       "type": "R",
                       "singleTariffPeriod": "P1Y"
@@ -8282,10 +8282,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1067296MRE3",
+              "planId": "AGL1067296MRE4",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1067296MRE3",
+            "planType": "E#R#AGL1067296MRE4",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -8352,21 +8352,21 @@
                 "tariffType": "TOU",
                 "contract": [
                   {
-                    "pricingModel": "TOU",
                     "benefitPeriod": "Ongoing",
+                    "pricingModel": "TOU",
                     "coolingOffDays": 10,
                     "solarFit": [
                       {
                         "tariffUType": "singleTariff",
                         "scheme": "OTHER",
+                        "rate": 1,
                         "singleTariffRates": [
                           {
                             "unitPrice": 1,
-                            "rebate": true,
-                            "measureUnit": "KWH"
+                            "measureUnit": "KWH",
+                            "rebate": true
                           }
                         ],
-                        "rate": 1,
                         "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
                         "description": "AGL Retailer Feed-in Tariff (exc GST if any)",
                         "type": "R",
@@ -8493,11 +8493,11 @@
                         "startDate": "2020-07-01"
                       }
                     ],
-                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. a Solar Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
+                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
                     "greenCharge": [
                       {
-                        "name": "Green Power Charge",
                         "chargeType": "A",
+                        "name": "Green Power Charge",
                         "description": "For 1.1c /kWh inc. GST we ensure energy equal to 100% of your usage will be fed into the grid from Accredited GreenPower generators.",
                         "option": [
                           {
@@ -8509,7 +8509,7 @@
                     ],
                     "onExpiry": "Your market contract is ongoing. From time to time, AGL reviews its offers and this offer will be reviewed with consideration to AGL's generally available market offers",
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
+                    "terms": "This offer applies to customers with an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
                     "timeDefinition": "LOCAL",
                     "billFrequency": [
                       {
@@ -8550,7 +8550,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1212289,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -8562,12 +8562,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1067296MRE3",
+                "planId": "AGL1067296MRE4",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-10-20"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1067296MRE3",
+              "planId": "AGL1067296MRE4",
               "postcodes": {
                 "5097": 1
               }
@@ -9164,7 +9164,7 @@
         }
       },
       {
-        "plan_id": "AGL1067308MRE2",
+        "plan_id": "AGL1067308MRE3",
         "plan_name": "Residential Netflix Plan - No Exit Fee",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -9279,7 +9279,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1067308MRE2",
+            "planId": "AGL1067308MRE3",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -9290,6 +9290,7 @@
                     {
                       "tariffUType": "singleTariff",
                       "scheme": "OTHER",
+                      "rate": 1,
                       "singleTariffRates": [
                         {
                           "unitPrice": 1,
@@ -9297,7 +9298,6 @@
                           "rebate": true
                         }
                       ],
-                      "rate": 1,
                       "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
                       "type": "R",
                       "singleTariffPeriod": "P1Y"
@@ -9305,14 +9305,14 @@
                     {
                       "tariffUType": "singleTariff",
                       "scheme": "PREMIUM",
+                      "rate": 44,
                       "singleTariffRates": [
                         {
                           "unitPrice": 44,
-                          "rebate": true,
-                          "measureUnit": "KWH"
+                          "measureUnit": "KWH",
+                          "rebate": true
                         }
                       ],
-                      "rate": 44,
                       "displayName": "Solar bonus scheme - Premium FiT",
                       "type": "G",
                       "singleTariffPeriod": "P1Y"
@@ -9431,10 +9431,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1067308MRE2",
+              "planId": "AGL1067308MRE3",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1067308MRE2",
+            "planType": "E#R#AGL1067308MRE3",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -9503,10 +9503,12 @@
                   {
                     "benefitPeriod": "Ongoing",
                     "pricingModel": "TOU",
+                    "coolingOffDays": 10,
                     "solarFit": [
                       {
                         "tariffUType": "singleTariff",
                         "scheme": "OTHER",
+                        "rate": 1,
                         "singleTariffRates": [
                           {
                             "unitPrice": 1,
@@ -9514,7 +9516,6 @@
                             "rebate": true
                           }
                         ],
-                        "rate": 1,
                         "displayName": "AGL Retailer Feed-in Tariff (exc GST if any)",
                         "description": "AGL Retailer Feed-in Tariff (exc GST if any)",
                         "type": "R",
@@ -9523,21 +9524,20 @@
                       {
                         "tariffUType": "singleTariff",
                         "scheme": "PREMIUM",
+                        "rate": 44,
                         "singleTariffRates": [
                           {
                             "unitPrice": 44,
-                            "rebate": true,
-                            "measureUnit": "KWH"
+                            "measureUnit": "KWH",
+                            "rebate": true
                           }
                         ],
-                        "rate": 44,
                         "displayName": "Solar bonus scheme - Premium FiT",
                         "description": "Solar bonus scheme - Premium FiT",
                         "type": "G",
                         "singleTariffPeriod": "P1Y"
                       }
                     ],
-                    "coolingOffDays": 10,
                     "additionalFeeInformation": "Additional fees and charges may apply. Please see the AGL fee schedules at agl.com.au/fees",
                     "fee": [
                       {
@@ -9648,17 +9648,17 @@
                             ]
                           }
                         ],
-                        "endDate": "2021-06-30",
                         "blockPeriod": "P1Y",
-                        "startDate": "2020-07-01",
-                        "dailySupplyCharge": 161.16
+                        "endDate": "2021-06-30",
+                        "dailySupplyCharge": 161.16,
+                        "startDate": "2020-07-01"
                       }
                     ],
-                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. a Solar Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
+                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
                     "greenCharge": [
                       {
-                        "name": "Green Power Charge",
                         "chargeType": "A",
+                        "name": "Green Power Charge",
                         "description": "For 1.1c /kWh inc. GST we ensure energy equal to 100% of your usage will be fed into the grid from Accredited GreenPower generators.",
                         "option": [
                           {
@@ -9676,7 +9676,7 @@
                       }
                     ],
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
+                    "terms": "This offer applies to customers with an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
                     "timeDefinition": "LOCAL",
                     "billFrequency": [
                       {
@@ -9723,7 +9723,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1189243,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -9735,12 +9735,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1067308MRE2",
+                "planId": "AGL1067308MRE3",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1067308MRE2",
+              "planId": "AGL1067308MRE3",
               "postcodes": {
                 "5097": 1
               }
@@ -9756,7 +9756,7 @@
         }
       },
       {
-        "plan_id": "AGL1067314MRE3",
+        "plan_id": "AGL1067314MRE4",
         "plan_name": "Residential Smart Saver - Velocity New To AGL",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -9871,7 +9871,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1067314MRE3",
+            "planId": "AGL1067314MRE4",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -10026,10 +10026,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1067314MRE3",
+              "planId": "AGL1067314MRE4",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1067314MRE3",
+            "planType": "E#R#AGL1067314MRE4",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -10249,7 +10249,7 @@
                         "startDate": "2020-07-01"
                       }
                     ],
-                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. a Solar Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
+                    "variation": "This plan has variable rates, fees, and charges, and may include energy payments for (e.g. Feed-in Tariff) that can change with notice to you. Any increases to your rates, fees or charges or reduction to energy payments will occur in July and you will receive at least five business days' notice. An increase to a tariff or charge or decrease in an energy payment made as a direct result of a tariff reassignment by your distributor may still occur at anytime.",
                     "greenCharge": [
                       {
                         "chargeType": "A",
@@ -10275,7 +10275,7 @@
                       }
                     ],
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
+                    "terms": "This offer applies to customers with an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au.",
                     "timeDefinition": "LOCAL",
                     "billFrequency": [
                       {
@@ -10322,7 +10322,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1217448,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -10334,12 +10334,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1067314MRE3",
+                "planId": "AGL1067314MRE4",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-11-10"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1067314MRE3",
+              "planId": "AGL1067314MRE4",
               "postcodes": {
                 "5097": 1
               }
@@ -10355,7 +10355,7 @@
         }
       },
       {
-        "plan_id": "AGL1123054SRE2",
+        "plan_id": "AGL1123054SRE3",
         "plan_name": "Residential Solar Sharer Offer - No Exit Fee",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -10505,7 +10505,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1123054SRE2",
+            "planId": "AGL1123054SRE3",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -10630,10 +10630,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1123054SRE2",
+              "planId": "AGL1123054SRE3",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1123054SRE2",
+            "planType": "E#R#AGL1123054SRE3",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -10853,8 +10853,8 @@
                         ],
                         "blockPeriod": "P1Y",
                         "endDate": "2021-06-30",
-                        "startDate": "2020-07-01",
-                        "dailySupplyCharge": 163.6828
+                        "dailySupplyCharge": 163.6828,
+                        "startDate": "2020-07-01"
                       }
                     ],
                     "variation": "We'll vary energy rates no more than once every 6 months. If we do, we'll publish the variation in a newspaper and on our website at least 10 business days before it takes effect. For any increases we'll notify you at least 5 business days prior (or 10 business days for Queensland electricity), or by your next bill where there is a reduction (or at least 5 business days prior for Queensland electricity). Other charges may be varied with notice.",
@@ -10866,7 +10866,7 @@
                       }
                     ],
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with a smart meter and an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au. AGL's standard retail contract rates are updated periodically on agl.com.au/src. For solar customers, discounts are applied before solar credits are applied.",
+                    "terms": "This offer applies to customers with a smart meter and an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au. AGL's standard retail contract rates are updated periodically on agl.com.au/src. For solar customers, discounts are applied before solar credits are applied.",
                     "timeDefinition": "LOCAL",
                     "billFrequency": [
                       {
@@ -10899,7 +10899,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1189243,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -10911,12 +10911,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1123054SRE2",
+                "planId": "AGL1123054SRE3",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1123054SRE2",
+              "planId": "AGL1123054SRE3",
               "postcodes": {
                 "5097": 1
               }
@@ -10932,7 +10932,7 @@
         }
       },
       {
-        "plan_id": "AGL1175228MRE1",
+        "plan_id": "AGL1175228MRE2",
         "plan_name": "Residential Three for Free - No Exit Fee",
         "retailer_name": "AGL",
         "plan_type": "TOU",
@@ -11082,7 +11082,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "AGL1175228MRE1",
+            "planId": "AGL1175228MRE2",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -11093,13 +11093,14 @@
                     {
                       "tariffUType": "timeVaryingTariffs",
                       "scheme": "OTHER",
-                      "rate": 15,
                       "endDate": "9999-12-31",
+                      "rate": 15,
                       "displayName": "15.00 cents/kwh from 5pm - 9pm",
                       "timeVaryingTariffs": [
                         {
                           "period": "P1Y",
                           "type": "PEAK",
+                          "displayName": "Evening Peak FiT",
                           "timeVariations": [
                             {
                               "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
@@ -11107,12 +11108,11 @@
                               "endTime": "2059"
                             }
                           ],
-                          "displayName": "Evening Peak FiT",
                           "rates": [
                             {
                               "unitPrice": 15,
-                              "rebate": true,
-                              "measureUnit": "KWH"
+                              "measureUnit": "KWH",
+                              "rebate": true
                             }
                           ]
                         }
@@ -11123,8 +11123,8 @@
                     {
                       "tariffUType": "timeVaryingTariffs",
                       "scheme": "OTHER",
-                      "rate": 0,
                       "endDate": "9999-12-31",
+                      "rate": 0,
                       "displayName": "0 cents/kwh all other times",
                       "timeVaryingTariffs": [
                         {
@@ -11207,8 +11207,8 @@
                         {
                           "blockRate": [
                             {
-                              "volume": 24,
                               "unitPrice": 0,
+                              "volume": 24,
                               "measureUnit": "KWH"
                             },
                             {
@@ -11258,10 +11258,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "AGL",
-              "planId": "AGL1175228MRE1",
+              "planId": "AGL1175228MRE2",
               "retailerCode": "AGL"
             },
-            "planType": "E#R#AGL1175228MRE1",
+            "planType": "E#R#AGL1175228MRE2",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -11335,14 +11335,15 @@
                       {
                         "tariffUType": "timeVaryingTariffs",
                         "scheme": "OTHER",
-                        "rate": 15,
                         "endDate": "9999-12-31",
+                        "rate": 15,
                         "displayName": "15.00 cents/kwh from 5pm - 9pm",
                         "description": "From 5pm - 9pm",
                         "timeVaryingTariffs": [
                           {
                             "period": "P1Y",
                             "type": "PEAK",
+                            "displayName": "Evening Peak FiT",
                             "timeVariations": [
                               {
                                 "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
@@ -11350,12 +11351,11 @@
                                 "endTime": "2059"
                               }
                             ],
-                            "displayName": "Evening Peak FiT",
                             "rates": [
                               {
                                 "unitPrice": 15,
-                                "rebate": true,
-                                "measureUnit": "KWH"
+                                "measureUnit": "KWH",
+                                "rebate": true
                               }
                             ]
                           }
@@ -11366,8 +11366,8 @@
                       {
                         "tariffUType": "timeVaryingTariffs",
                         "scheme": "OTHER",
-                        "rate": 0,
                         "endDate": "9999-12-31",
+                        "rate": 0,
                         "displayName": "0 cents/kwh all other times",
                         "description": "All other times",
                         "timeVaryingTariffs": [
@@ -11485,8 +11485,8 @@
                             "description": "Three for Free Usage",
                             "blockRate": [
                               {
-                                "volume": 24,
                                 "unitPrice": 0,
+                                "volume": 24,
                                 "measureUnit": "KWH"
                               },
                               {
@@ -11527,8 +11527,8 @@
                             ]
                           }
                         ],
-                        "endDate": "2021-06-30",
                         "blockPeriod": "P1D",
+                        "endDate": "2021-06-30",
                         "dailySupplyCharge": 162.04,
                         "startDate": "2020-07-01"
                       }
@@ -11555,12 +11555,8 @@
                       }
                     ],
                     "fuelType": "E",
-                    "terms": "This offer applies to customers with a smart meter and an applicable network tariff. For solar feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au. AGL's standard retail contract rates are updated periodically on agl.com.au/src. For solar customers, discounts are applied before solar credits are applied.",
+                    "terms": "This offer applies to customers with a smart meter and an applicable network tariff. For feed-in tariff eligibility, or for further information about the terms and conditions applicable to this energy offer, please contact AGL on 131 245 or visit agl.com.au. AGL's standard retail contract rates are updated periodically on agl.com.au/src. For solar customers, discounts are applied before solar credits are applied.",
                     "timeDefinition": "LOCAL",
-                    "meterType": [
-                      "Type 4",
-                      "Type 4a"
-                    ],
                     "billFrequency": [
                       {
                         "number": 3,
@@ -11570,6 +11566,10 @@
                         "number": 1,
                         "period": "M"
                       }
+                    ],
+                    "meterType": [
+                      "Type 4",
+                      "Type 4a"
                     ],
                     "paymentOption": [
                       "P",
@@ -11588,7 +11588,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1175224,
+                "batchId": 1226005,
                 "retailerId": "9620",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -11600,12 +11600,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "AGL",
-                "planId": "AGL1175228MRE1",
+                "planId": "AGL1175228MRE2",
                 "retailerCode": "AGL",
                 "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "effectiveDate": "2026-12-09"
               },
-              "planId": "AGL1175228MRE1",
+              "planId": "AGL1175228MRE2",
               "postcodes": {
                 "5097": 1
               }
@@ -57073,7 +57073,7 @@
         }
       },
       {
-        "plan_id": "KOG1060403MRE4",
+        "plan_id": "KOG1221648MRE1",
         "plan_name": "Kogan Solar Sharer",
         "retailer_name": "Kogan Energy",
         "plan_type": "TOU",
@@ -57181,6 +57181,14 @@
                 "rate_type": null,
                 "start_usage": 0,
                 "end_usage": null
+              },
+              {
+                "unit_price": 17.8756,
+                "unit_price_gst": 19.66316,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
               }
             ]
           }
@@ -57207,7 +57215,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "KOG1060403MRE4",
+            "planId": "KOG1221648MRE1",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -57236,8 +57244,8 @@
                       "singleTariffRates": [
                         {
                           "unitPrice": 49,
-                          "rebate": true,
-                          "measureUnit": "KWH"
+                          "measureUnit": "KWH",
+                          "rebate": true
                         }
                       ],
                       "displayName": "SA Feed-in Scheme",
@@ -57295,12 +57303,17 @@
                           "blockRate": [
                             {
                               "unitPrice": 0,
+                              "volume": 24,
+                              "measureUnit": "KWH"
+                            },
+                            {
+                              "unitPrice": 17.8756,
                               "measureUnit": "KWH"
                             }
                           ]
                         }
                       ],
-                      "blockPeriod": "P1Y",
+                      "blockPeriod": "P1D",
                       "dailySupplyCharge": 158.6828
                     }
                   ],
@@ -57327,10 +57340,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "Kogan Energy",
-              "planId": "KOG1060403MRE4",
+              "planId": "KOG1221648MRE1",
               "retailerCode": "KOG"
             },
-            "planType": "E#R#KOG1060403MRE4",
+            "planType": "E#R#KOG1221648MRE1",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -57398,6 +57411,7 @@
                 "contract": [
                   {
                     "pricingModel": "TOU",
+                    "coolingOffDays": 10,
                     "solarFit": [
                       {
                         "tariffUType": "singleTariff",
@@ -57422,8 +57436,8 @@
                         "singleTariffRates": [
                           {
                             "unitPrice": 49,
-                            "rebate": true,
-                            "measureUnit": "KWH"
+                            "measureUnit": "KWH",
+                            "rebate": true
                           }
                         ],
                         "displayName": "SA Feed-in Scheme",
@@ -57432,7 +57446,6 @@
                         "singleTariffPeriod": "P1Y"
                       }
                     ],
-                    "coolingOffDays": 10,
                     "additionalFeeInformation": "Other fees may apply. Information is set out on our fees page: powershop.com.au/fees.",
                     "fee": [
                       {
@@ -57529,6 +57542,11 @@
                             "blockRate": [
                               {
                                 "unitPrice": 0,
+                                "volume": 24,
+                                "measureUnit": "KWH"
+                              },
+                              {
+                                "unitPrice": 17.8756,
                                 "measureUnit": "KWH"
                               }
                             ],
@@ -57542,10 +57560,10 @@
                             ]
                           }
                         ],
+                        "blockPeriod": "P1D",
                         "endDate": "2020-06-30",
-                        "blockPeriod": "P1Y",
-                        "startDate": "2020-07-01",
-                        "dailySupplyCharge": 158.6828
+                        "dailySupplyCharge": 158.6828,
+                        "startDate": "2020-07-01"
                       }
                     ],
                     "variation": "We may vary your prices in accordance with our regulatory requirements. If we vary your prices we�ll give you advance notice, usually by email.",
@@ -57585,7 +57603,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1168021,
+                "batchId": 1221598,
                 "retailerId": "1026340",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -57596,12 +57614,12 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "Kogan Energy",
-                "planId": "KOG1060403MRE4",
+                "planId": "KOG1221648MRE1",
                 "retailerCode": "KOG",
                 "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "effectiveDate": "2026-12-10"
               },
-              "planId": "KOG1060403MRE4",
+              "planId": "KOG1221648MRE1",
               "postcodes": {
                 "5097": 1
               }
@@ -88417,569 +88435,7 @@
         }
       },
       {
-        "plan_id": "PSH1060402SRE3",
-        "plan_name": "Powershop Solar Sharer Standing Offer",
-        "retailer_name": "Powershop",
-        "plan_type": "TOU",
-        "tariff_type": "TOU",
-        "monthly_cost": 350,
-        "quarterly_cost": 1030,
-        "annual_cost": 4160,
-        "peak_cost": 58.84197,
-        "shoulder_cost": 35.17074,
-        "off_peak_cost": 19.66316,
-        "daily_supply_charge": 180.05108,
-        "detailed_time_blocks": [
-          {
-            "name": "Peak",
-            "description": "6am - 10am and 4pm - 12am all days",
-            "time_of_use_period": "P",
-            "time_periods": [
-              {
-                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                "start_time": "0600",
-                "end_time": "0959"
-              },
-              {
-                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                "start_time": "1600",
-                "end_time": "2359"
-              }
-            ],
-            "rates": [
-              {
-                "unit_price": 53.4927,
-                "unit_price_gst": 58.84197,
-                "measure_unit": "KWH",
-                "rate_type": null,
-                "start_usage": 0,
-                "end_usage": null
-              }
-            ]
-          },
-          {
-            "name": "Shoulder",
-            "description": "10am - 12pm and 3pm - 4pm on all days",
-            "time_of_use_period": "S",
-            "time_periods": [
-              {
-                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                "start_time": "1000",
-                "end_time": "1159"
-              },
-              {
-                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                "start_time": "1500",
-                "end_time": "1559"
-              }
-            ],
-            "rates": [
-              {
-                "unit_price": 17.8756,
-                "unit_price_gst": 19.66316,
-                "measure_unit": "KWH",
-                "rate_type": null,
-                "start_usage": 0,
-                "end_usage": null
-              }
-            ]
-          },
-          {
-            "name": "Shoulder",
-            "description": "All other times",
-            "time_of_use_period": "S1",
-            "time_periods": [
-              {
-                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                "start_time": "0000",
-                "end_time": "0559"
-              }
-            ],
-            "rates": [
-              {
-                "unit_price": 31.9734,
-                "unit_price_gst": 35.17074,
-                "measure_unit": "KWH",
-                "rate_type": null,
-                "start_usage": 0,
-                "end_usage": null
-              }
-            ]
-          },
-          {
-            "name": "Off Peak",
-            "description": "12pm - 3pm on all days",
-            "time_of_use_period": "OP",
-            "time_periods": [
-              {
-                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                "start_time": "1200",
-                "end_time": "1459"
-              }
-            ],
-            "rates": [
-              {
-                "unit_price": 0,
-                "unit_price_gst": 0.0,
-                "measure_unit": "KWH",
-                "rate_type": null,
-                "start_usage": 0,
-                "end_usage": null
-              }
-            ]
-          }
-        ],
-        "fees": {
-          "move_in_new_connection_fee": 66.54,
-          "paper_bill_fee": null,
-          "payment_processing_fees": [],
-          "late_payment_fee": null,
-          "disconnection_fee_move_out": null,
-          "disconnection_fee_non_payment": null,
-          "reconnection_fee": null,
-          "other_fees": [],
-          "credit_card_payment_fees": [],
-          "membership_fee": null
-        },
-        "membership_fee_annual": 0,
-        "membership_fee_quarterly": 0,
-        "membership_fee_monthly": 0,
-        "solar_feed_in_rate_r": 1,
-        "payment_options": [
-          "Direct Debit",
-          "Credit Card"
-        ],
-        "raw_plan_data_complete": {
-          "main_api_response": {
-            "planId": "PSH1060402SRE3",
-            "planData": {
-              "tariffType": "TOU",
-              "contract": [
-                {
-                  "pricingModel": "TOU",
-                  "solarFit": [
-                    {
-                      "tariffUType": "singleTariff",
-                      "scheme": "OTHER",
-                      "singleTariffRates": [
-                        {
-                          "unitPrice": 1,
-                          "rebate": true,
-                          "measureUnit": "KWH"
-                        }
-                      ],
-                      "rate": 1,
-                      "displayName": "Voluntary FIT",
-                      "type": "R",
-                      "singleTariffPeriod": "P1Y"
-                    },
-                    {
-                      "tariffUType": "singleTariff",
-                      "scheme": "OTHER",
-                      "rate": 49,
-                      "singleTariffRates": [
-                        {
-                          "unitPrice": 49,
-                          "measureUnit": "KWH",
-                          "rebate": true
-                        }
-                      ],
-                      "displayName": "SA Feed-in Scheme",
-                      "type": "G",
-                      "singleTariffPeriod": "P1Y"
-                    }
-                  ],
-                  "fee": [
-                    {
-                      "amount": 0,
-                      "feeType": "OF",
-                      "feeTerm": "F"
-                    },
-                    {
-                      "amount": 66.54,
-                      "feeType": "DiscoF",
-                      "feeTerm": "F"
-                    },
-                    {
-                      "amount": 66.54,
-                      "feeType": "ConnF",
-                      "feeTerm": "F"
-                    }
-                  ],
-                  "termType": "N",
-                  "networkTariffType": "PD",
-                  "tariffPeriod": [
-                    {
-                      "touBlock": [
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 53.4927,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        },
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 17.8756,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        },
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 31.9734,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        },
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 0,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        }
-                      ],
-                      "blockPeriod": "P1Y",
-                      "dailySupplyCharge": 163.6828
-                    }
-                  ],
-                  "greenCharge": [
-                    {
-                      "chargeType": "A"
-                    }
-                  ],
-                  "fuelType": "E",
-                  "meterType": [
-                    "Type 4",
-                    "Type 4a",
-                    "Type 5"
-                  ],
-                  "paymentOption": [
-                    "DD",
-                    "CC"
-                  ],
-                  "eligibilityRestriction": [
-                    {
-                      "type": "SM",
-                      "description": "This is a Standing Offer available to residential customers in the [SA Power Networks] Network. Must have a smart meter."
-                    }
-                  ]
-                }
-              ],
-              "planName": "Powershop Solar Sharer Standing Offer",
-              "retailerId": "9625",
-              "customerType": "R",
-              "fuelType": "E",
-              "retailerName": "Powershop",
-              "planId": "PSH1060402SRE3",
-              "retailerCode": "PSH"
-            },
-            "planType": "E#R#PSH1060402SRE3",
-            "postcode": 5097,
-            "pcr": {
-              "costs": {
-                "electricity": {
-                  "large": {
-                    "monthly": {
-                      "allDiscounts": 350,
-                      "guaranteedDiscount": 350,
-                      "noDiscounts": 350
-                    },
-                    "quarterly": {
-                      "allDiscounts": 1030,
-                      "guaranteedDiscount": 1030,
-                      "noDiscounts": 1030
-                    },
-                    "yearly": {
-                      "allDiscounts": 4160,
-                      "guaranteedDiscount": 4160,
-                      "noDiscounts": 4160
-                    }
-                  },
-                  "medium": {
-                    "monthly": {
-                      "allDiscounts": 260,
-                      "guaranteedDiscount": 260,
-                      "noDiscounts": 260
-                    },
-                    "quarterly": {
-                      "allDiscounts": 760,
-                      "guaranteedDiscount": 760,
-                      "noDiscounts": 760
-                    },
-                    "yearly": {
-                      "allDiscounts": 3060,
-                      "guaranteedDiscount": 3060,
-                      "noDiscounts": 3060
-                    }
-                  },
-                  "small": {
-                    "monthly": {
-                      "allDiscounts": 170,
-                      "guaranteedDiscount": 170,
-                      "noDiscounts": 170
-                    },
-                    "quarterly": {
-                      "allDiscounts": 470,
-                      "guaranteedDiscount": 470,
-                      "noDiscounts": 470
-                    },
-                    "yearly": {
-                      "allDiscounts": 1980,
-                      "guaranteedDiscount": 1980,
-                      "noDiscounts": 1980
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "detailed_api_response": {
-            "data": {
-              "planData": {
-                "planType": "S",
-                "tariffType": "TOU",
-                "contract": [
-                  {
-                    "pricingModel": "TOU",
-                    "solarFit": [
-                      {
-                        "tariffUType": "singleTariff",
-                        "scheme": "OTHER",
-                        "singleTariffRates": [
-                          {
-                            "unitPrice": 1,
-                            "rebate": true,
-                            "measureUnit": "KWH"
-                          }
-                        ],
-                        "rate": 1,
-                        "displayName": "Voluntary FIT",
-                        "description": "Retailer Feed-in Tariff",
-                        "type": "R",
-                        "singleTariffPeriod": "P1Y"
-                      },
-                      {
-                        "tariffUType": "singleTariff",
-                        "scheme": "OTHER",
-                        "rate": 49,
-                        "singleTariffRates": [
-                          {
-                            "unitPrice": 49,
-                            "measureUnit": "KWH",
-                            "rebate": true
-                          }
-                        ],
-                        "displayName": "SA Feed-in Scheme",
-                        "description": "Government feed-in tariff",
-                        "type": "G",
-                        "singleTariffPeriod": "P1Y"
-                      }
-                    ],
-                    "coolingOffDays": 10,
-                    "additionalFeeInformation": "Other fees may apply. Information is set out on our fees page: powershop.com.au/fees.",
-                    "fee": [
-                      {
-                        "description": "Other fees may apply. Information is set out on our fees page: powershop.com.au/fees.",
-                        "amount": 0,
-                        "feeType": "OF",
-                        "feeTerm": "F"
-                      },
-                      {
-                        "description": "A manual disconnection fee",
-                        "amount": 66.54,
-                        "feeType": "DiscoF",
-                        "feeTerm": "F"
-                      },
-                      {
-                        "description": "A manual connection fee",
-                        "amount": 66.54,
-                        "feeType": "ConnF",
-                        "feeTerm": "F"
-                      }
-                    ],
-                    "termType": "N",
-                    "networkTariffType": "PD",
-                    "tariffPeriod": [
-                      {
-                        "touBlock": [
-                          {
-                            "name": "Peak",
-                            "description": "6am - 10am and 4pm - 12am all days",
-                            "blockRate": [
-                              {
-                                "unitPrice": 53.4927,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "P",
-                            "timeOfUse": [
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "0600",
-                                "endTime": "0959"
-                              },
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "1600",
-                                "endTime": "2359"
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Shoulder",
-                            "description": "10am - 12pm and 3pm - 4pm on all days",
-                            "blockRate": [
-                              {
-                                "unitPrice": 17.8756,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "S",
-                            "timeOfUse": [
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "1000",
-                                "endTime": "1159"
-                              },
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "1500",
-                                "endTime": "1559"
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Shoulder",
-                            "description": "All other times",
-                            "blockRate": [
-                              {
-                                "unitPrice": 31.9734,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "S1",
-                            "timeOfUse": [
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "0000",
-                                "endTime": "0559"
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Off Peak",
-                            "description": "12pm - 3pm on all days",
-                            "blockRate": [
-                              {
-                                "unitPrice": 0,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "OP",
-                            "timeOfUse": [
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "1200",
-                                "endTime": "1459"
-                              }
-                            ]
-                          }
-                        ],
-                        "endDate": "2020-06-30",
-                        "blockPeriod": "P1Y",
-                        "startDate": "2020-07-01",
-                        "dailySupplyCharge": 163.6828
-                      }
-                    ],
-                    "variation": "We may vary your prices in accordance with our regulatory requirements. If we vary your prices we�ll give you advance notice, usually by email.",
-                    "greenCharge": [
-                      {
-                        "chargeType": "A",
-                        "name": "Green Power Charge",
-                        "description": "100% GreenPower for 1.1c/kWh inc. GST (no discounts apply to GreenPower charges). You can purchase as much, or as little, 100% GreenPower as you like.",
-                        "option": [
-                          {
-                            "pctGreenPower": 100,
-                            "chargeAmount": 0.011
-                          }
-                        ]
-                      }
-                    ],
-                    "onExpiry": "This is an ongoing contract (until you or we end it) with no exit fees.",
-                    "fuelType": "E",
-                    "terms": "This offer is available to customers within the [SA Power Networks] distribution zone with the applicable network tariff and meter configuration, and where Powershop is the retailer responsible for electricity supplied at the premises. For further information in relation to Powershop and this offer - see our full terms and conditions at: powershop.com.au/terms-and-conditions",
-                    "timeDefinition": "LOCAL",
-                    "meterType": [
-                      "Type 4",
-                      "Type 4a",
-                      "Type 5"
-                    ],
-                    "billFrequency": [
-                      {
-                        "number": 1,
-                        "period": "M"
-                      }
-                    ],
-                    "paymentOption": [
-                      "DD",
-                      "CC"
-                    ],
-                    "eligibilityRestriction": [
-                      {
-                        "type": "SM",
-                        "description": "This is a Standing Offer available to residential customers in the [SA Power Networks] Network. Must have a smart meter."
-                      }
-                    ],
-                    "isFixed": false
-                  }
-                ],
-                "planName": "Powershop Solar Sharer Standing Offer",
-                "planStatus": "PUBLISHED",
-                "supplyArea": [
-                  {
-                    "name": "SA Power Networks",
-                    "id": "42"
-                  }
-                ],
-                "batchId": 1168021,
-                "retailerId": "9625",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
-                "tags": [
-                  "PS FB AER SSO Elec 0726",
-                  "RTOU"
-                ],
-                "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Powershop",
-                "planId": "PSH1060402SRE3",
-                "retailerCode": "PSH",
-                "state": "SA",
-                "effectiveDate": "2026-10-01"
-              },
-              "planId": "PSH1060402SRE3",
-              "postcodes": {
-                "5097": 1
-              }
-            }
-          }
-        },
-        "raw_plan_data": {
-          "eligibility_restrictions": true,
-          "has_discounts": false,
-          "distributor": null,
-          "state": null,
-          "postcode": null
-        }
-      },
-      {
-        "plan_id": "PSH1060404MRE3",
+        "plan_id": "PSH1221610MRE1",
         "plan_name": "Solar Sharer",
         "retailer_name": "Powershop",
         "plan_type": "TOU",
@@ -89087,6 +88543,14 @@
                 "rate_type": null,
                 "start_usage": 0,
                 "end_usage": null
+              },
+              {
+                "unit_price": 17.8756,
+                "unit_price_gst": 19.66316,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
               }
             ]
           }
@@ -89113,7 +88577,7 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "PSH1060404MRE3",
+            "planId": "PSH1221610MRE1",
             "planData": {
               "tariffType": "TOU",
               "contract": [
@@ -89123,14 +88587,14 @@
                     {
                       "tariffUType": "singleTariff",
                       "scheme": "OTHER",
+                      "rate": 1,
                       "singleTariffRates": [
                         {
                           "unitPrice": 1,
-                          "rebate": true,
-                          "measureUnit": "KWH"
+                          "measureUnit": "KWH",
+                          "rebate": true
                         }
                       ],
-                      "rate": 1,
                       "displayName": "Voluntary FIT",
                       "type": "R",
                       "singleTariffPeriod": "P1Y"
@@ -89142,8 +88606,8 @@
                       "singleTariffRates": [
                         {
                           "unitPrice": 49,
-                          "rebate": true,
-                          "measureUnit": "KWH"
+                          "measureUnit": "KWH",
+                          "rebate": true
                         }
                       ],
                       "displayName": "SA Feed-in Scheme",
@@ -89201,12 +88665,17 @@
                           "blockRate": [
                             {
                               "unitPrice": 0,
+                              "volume": 24,
+                              "measureUnit": "KWH"
+                            },
+                            {
+                              "unitPrice": 17.8756,
                               "measureUnit": "KWH"
                             }
                           ]
                         }
                       ],
-                      "blockPeriod": "P1Y",
+                      "blockPeriod": "P1D",
                       "dailySupplyCharge": 158.6828
                     }
                   ],
@@ -89238,10 +88707,10 @@
               "customerType": "R",
               "fuelType": "E",
               "retailerName": "Powershop",
-              "planId": "PSH1060404MRE3",
+              "planId": "PSH1221610MRE1",
               "retailerCode": "PSH"
             },
-            "planType": "E#R#PSH1060404MRE3",
+            "planType": "E#R#PSH1221610MRE1",
             "postcode": 5097,
             "pcr": {
               "costs": {
@@ -89314,14 +88783,14 @@
                       {
                         "tariffUType": "singleTariff",
                         "scheme": "OTHER",
+                        "rate": 1,
                         "singleTariffRates": [
                           {
                             "unitPrice": 1,
-                            "rebate": true,
-                            "measureUnit": "KWH"
+                            "measureUnit": "KWH",
+                            "rebate": true
                           }
                         ],
-                        "rate": 1,
                         "displayName": "Voluntary FIT",
                         "description": "Retailer Feed-in Tariff",
                         "type": "R",
@@ -89334,8 +88803,8 @@
                         "singleTariffRates": [
                           {
                             "unitPrice": 49,
-                            "rebate": true,
-                            "measureUnit": "KWH"
+                            "measureUnit": "KWH",
+                            "rebate": true
                           }
                         ],
                         "displayName": "SA Feed-in Scheme",
@@ -89440,6 +88909,11 @@
                             "blockRate": [
                               {
                                 "unitPrice": 0,
+                                "volume": 24,
+                                "measureUnit": "KWH"
+                              },
+                              {
+                                "unitPrice": 17.8756,
                                 "measureUnit": "KWH"
                               }
                             ],
@@ -89453,8 +88927,8 @@
                             ]
                           }
                         ],
+                        "blockPeriod": "P1D",
                         "endDate": "2020-06-30",
-                        "blockPeriod": "P1Y",
                         "dailySupplyCharge": 158.6828,
                         "startDate": "2020-07-01"
                       }
@@ -89462,8 +88936,8 @@
                     "variation": "We may vary your prices in accordance with our regulatory requirements. If we vary your prices we�ll give you advance notice, usually by email.",
                     "greenCharge": [
                       {
-                        "name": "Green Power Charge",
                         "chargeType": "A",
+                        "name": "Green Power Charge",
                         "description": "100% GreenPower for 1.1c/kWh inc. GST (no discounts apply to GreenPower charges). You can purchase as much, or as little, 100% GreenPower as you like.",
                         "option": [
                           {
@@ -89477,16 +88951,16 @@
                     "fuelType": "E",
                     "terms": "A credit card or direct debit payment method is required as part of the sign up process. Other payment methods are available. You can change your payment method by contacting Powershop on 1800 462 668 For further information in relation to this offer, see our terms and conditions at: powershop.com.au/terms-and-conditions",
                     "timeDefinition": "LOCAL",
-                    "meterType": [
-                      "Type 4",
-                      "Type 4a",
-                      "Type 5"
-                    ],
                     "billFrequency": [
                       {
                         "number": 1,
                         "period": "M"
                       }
+                    ],
+                    "meterType": [
+                      "Type 4",
+                      "Type 4a",
+                      "Type 5"
                     ],
                     "paymentOption": [
                       "DD",
@@ -89509,7 +88983,7 @@
                     "id": "42"
                   }
                 ],
-                "batchId": 1168021,
+                "batchId": 1221598,
                 "retailerId": "9625",
                 "distributor": "SA Power Networks",
                 "genAvailable": true,
@@ -89520,12 +88994,592 @@
                 "customerType": "R",
                 "fuelType": "E",
                 "retailerName": "Powershop",
-                "planId": "PSH1060404MRE3",
+                "planId": "PSH1221610MRE1",
                 "retailerCode": "PSH",
                 "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "effectiveDate": "2026-12-10"
               },
-              "planId": "PSH1060404MRE3",
+              "planId": "PSH1221610MRE1",
+              "postcodes": {
+                "5097": 1
+              }
+            }
+          }
+        },
+        "raw_plan_data": {
+          "eligibility_restrictions": true,
+          "has_discounts": false,
+          "distributor": null,
+          "state": null,
+          "postcode": null
+        }
+      },
+      {
+        "plan_id": "PSH1221614SRE1",
+        "plan_name": "Powershop Solar Sharer Standing Offer",
+        "retailer_name": "Powershop",
+        "plan_type": "TOU",
+        "tariff_type": "TOU",
+        "monthly_cost": 350,
+        "quarterly_cost": 1030,
+        "annual_cost": 4160,
+        "peak_cost": 58.84197,
+        "shoulder_cost": 35.17074,
+        "off_peak_cost": 19.66316,
+        "daily_supply_charge": 180.05108,
+        "detailed_time_blocks": [
+          {
+            "name": "Peak",
+            "description": "6am - 10am and 4pm - 12am all days",
+            "time_of_use_period": "P",
+            "time_periods": [
+              {
+                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                "start_time": "0600",
+                "end_time": "0959"
+              },
+              {
+                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                "start_time": "1600",
+                "end_time": "2359"
+              }
+            ],
+            "rates": [
+              {
+                "unit_price": 53.4927,
+                "unit_price_gst": 58.84197,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
+              }
+            ]
+          },
+          {
+            "name": "Shoulder",
+            "description": "10am - 12pm and 3pm - 4pm on all days",
+            "time_of_use_period": "S",
+            "time_periods": [
+              {
+                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                "start_time": "1000",
+                "end_time": "1159"
+              },
+              {
+                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                "start_time": "1500",
+                "end_time": "1559"
+              }
+            ],
+            "rates": [
+              {
+                "unit_price": 17.8756,
+                "unit_price_gst": 19.66316,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
+              }
+            ]
+          },
+          {
+            "name": "Shoulder",
+            "description": "All other times",
+            "time_of_use_period": "S1",
+            "time_periods": [
+              {
+                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                "start_time": "0000",
+                "end_time": "0559"
+              }
+            ],
+            "rates": [
+              {
+                "unit_price": 31.9734,
+                "unit_price_gst": 35.17074,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
+              }
+            ]
+          },
+          {
+            "name": "Off Peak",
+            "description": "12pm - 3pm on all days",
+            "time_of_use_period": "OP",
+            "time_periods": [
+              {
+                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                "start_time": "1200",
+                "end_time": "1459"
+              }
+            ],
+            "rates": [
+              {
+                "unit_price": 0,
+                "unit_price_gst": 0.0,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
+              },
+              {
+                "unit_price": 17.8756,
+                "unit_price_gst": 19.66316,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
+              }
+            ]
+          }
+        ],
+        "fees": {
+          "move_in_new_connection_fee": 66.54,
+          "paper_bill_fee": null,
+          "payment_processing_fees": [],
+          "late_payment_fee": null,
+          "disconnection_fee_move_out": null,
+          "disconnection_fee_non_payment": null,
+          "reconnection_fee": null,
+          "other_fees": [],
+          "credit_card_payment_fees": [],
+          "membership_fee": null
+        },
+        "membership_fee_annual": 0,
+        "membership_fee_quarterly": 0,
+        "membership_fee_monthly": 0,
+        "solar_feed_in_rate_r": 1,
+        "payment_options": [
+          "Direct Debit",
+          "Credit Card"
+        ],
+        "raw_plan_data_complete": {
+          "main_api_response": {
+            "planId": "PSH1221614SRE1",
+            "planData": {
+              "tariffType": "TOU",
+              "contract": [
+                {
+                  "pricingModel": "TOU",
+                  "solarFit": [
+                    {
+                      "tariffUType": "singleTariff",
+                      "scheme": "OTHER",
+                      "rate": 1,
+                      "singleTariffRates": [
+                        {
+                          "unitPrice": 1,
+                          "measureUnit": "KWH",
+                          "rebate": true
+                        }
+                      ],
+                      "displayName": "Voluntary FIT",
+                      "type": "R",
+                      "singleTariffPeriod": "P1Y"
+                    },
+                    {
+                      "tariffUType": "singleTariff",
+                      "scheme": "OTHER",
+                      "rate": 49,
+                      "singleTariffRates": [
+                        {
+                          "unitPrice": 49,
+                          "measureUnit": "KWH",
+                          "rebate": true
+                        }
+                      ],
+                      "displayName": "SA Feed-in Scheme",
+                      "type": "G",
+                      "singleTariffPeriod": "P1Y"
+                    }
+                  ],
+                  "fee": [
+                    {
+                      "amount": 0,
+                      "feeType": "OF",
+                      "feeTerm": "F"
+                    },
+                    {
+                      "amount": 66.54,
+                      "feeType": "DiscoF",
+                      "feeTerm": "F"
+                    },
+                    {
+                      "amount": 66.54,
+                      "feeType": "ConnF",
+                      "feeTerm": "F"
+                    }
+                  ],
+                  "termType": "N",
+                  "networkTariffType": "PD",
+                  "tariffPeriod": [
+                    {
+                      "touBlock": [
+                        {
+                          "blockRate": [
+                            {
+                              "unitPrice": 53.4927,
+                              "measureUnit": "KWH"
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "unitPrice": 17.8756,
+                              "measureUnit": "KWH"
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "unitPrice": 31.9734,
+                              "measureUnit": "KWH"
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "unitPrice": 0,
+                              "volume": 24,
+                              "measureUnit": "KWH"
+                            },
+                            {
+                              "unitPrice": 17.8756,
+                              "measureUnit": "KWH"
+                            }
+                          ]
+                        }
+                      ],
+                      "blockPeriod": "P1D",
+                      "dailySupplyCharge": 163.6828
+                    }
+                  ],
+                  "greenCharge": [
+                    {
+                      "chargeType": "A"
+                    }
+                  ],
+                  "fuelType": "E",
+                  "meterType": [
+                    "Type 4",
+                    "Type 4a",
+                    "Type 5"
+                  ],
+                  "paymentOption": [
+                    "DD",
+                    "CC"
+                  ],
+                  "eligibilityRestriction": [
+                    {
+                      "type": "SM",
+                      "description": "This is a Standing Offer available to residential customers in the [SA Power Networks] Network. Must have a smart meter."
+                    }
+                  ]
+                }
+              ],
+              "planName": "Powershop Solar Sharer Standing Offer",
+              "retailerId": "9625",
+              "customerType": "R",
+              "fuelType": "E",
+              "retailerName": "Powershop",
+              "planId": "PSH1221614SRE1",
+              "retailerCode": "PSH"
+            },
+            "planType": "E#R#PSH1221614SRE1",
+            "postcode": 5097,
+            "pcr": {
+              "costs": {
+                "electricity": {
+                  "large": {
+                    "monthly": {
+                      "allDiscounts": 350,
+                      "guaranteedDiscount": 350,
+                      "noDiscounts": 350
+                    },
+                    "quarterly": {
+                      "allDiscounts": 1030,
+                      "guaranteedDiscount": 1030,
+                      "noDiscounts": 1030
+                    },
+                    "yearly": {
+                      "allDiscounts": 4160,
+                      "guaranteedDiscount": 4160,
+                      "noDiscounts": 4160
+                    }
+                  },
+                  "medium": {
+                    "monthly": {
+                      "allDiscounts": 260,
+                      "guaranteedDiscount": 260,
+                      "noDiscounts": 260
+                    },
+                    "quarterly": {
+                      "allDiscounts": 760,
+                      "guaranteedDiscount": 760,
+                      "noDiscounts": 760
+                    },
+                    "yearly": {
+                      "allDiscounts": 3060,
+                      "guaranteedDiscount": 3060,
+                      "noDiscounts": 3060
+                    }
+                  },
+                  "small": {
+                    "monthly": {
+                      "allDiscounts": 170,
+                      "guaranteedDiscount": 170,
+                      "noDiscounts": 170
+                    },
+                    "quarterly": {
+                      "allDiscounts": 470,
+                      "guaranteedDiscount": 470,
+                      "noDiscounts": 470
+                    },
+                    "yearly": {
+                      "allDiscounts": 1980,
+                      "guaranteedDiscount": 1980,
+                      "noDiscounts": 1980
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "detailed_api_response": {
+            "data": {
+              "planData": {
+                "planType": "S",
+                "tariffType": "TOU",
+                "contract": [
+                  {
+                    "pricingModel": "TOU",
+                    "coolingOffDays": 10,
+                    "solarFit": [
+                      {
+                        "tariffUType": "singleTariff",
+                        "scheme": "OTHER",
+                        "rate": 1,
+                        "singleTariffRates": [
+                          {
+                            "unitPrice": 1,
+                            "measureUnit": "KWH",
+                            "rebate": true
+                          }
+                        ],
+                        "displayName": "Voluntary FIT",
+                        "description": "Retailer Feed-in Tariff",
+                        "type": "R",
+                        "singleTariffPeriod": "P1Y"
+                      },
+                      {
+                        "tariffUType": "singleTariff",
+                        "scheme": "OTHER",
+                        "rate": 49,
+                        "singleTariffRates": [
+                          {
+                            "unitPrice": 49,
+                            "measureUnit": "KWH",
+                            "rebate": true
+                          }
+                        ],
+                        "displayName": "SA Feed-in Scheme",
+                        "description": "Government feed-in tariff",
+                        "type": "G",
+                        "singleTariffPeriod": "P1Y"
+                      }
+                    ],
+                    "additionalFeeInformation": "Other fees may apply. Information is set out on our fees page: powershop.com.au/fees.",
+                    "fee": [
+                      {
+                        "description": "Other fees may apply. Information is set out on our fees page: powershop.com.au/fees.",
+                        "amount": 0,
+                        "feeType": "OF",
+                        "feeTerm": "F"
+                      },
+                      {
+                        "description": "A manual disconnection fee",
+                        "amount": 66.54,
+                        "feeType": "DiscoF",
+                        "feeTerm": "F"
+                      },
+                      {
+                        "description": "A manual connection fee",
+                        "amount": 66.54,
+                        "feeType": "ConnF",
+                        "feeTerm": "F"
+                      }
+                    ],
+                    "termType": "N",
+                    "networkTariffType": "PD",
+                    "tariffPeriod": [
+                      {
+                        "touBlock": [
+                          {
+                            "name": "Peak",
+                            "description": "6am - 10am and 4pm - 12am all days",
+                            "blockRate": [
+                              {
+                                "unitPrice": 53.4927,
+                                "measureUnit": "KWH"
+                              }
+                            ],
+                            "timeOfUsePeriod": "P",
+                            "timeOfUse": [
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "startTime": "0600",
+                                "endTime": "0959"
+                              },
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "startTime": "1600",
+                                "endTime": "2359"
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Shoulder",
+                            "description": "10am - 12pm and 3pm - 4pm on all days",
+                            "blockRate": [
+                              {
+                                "unitPrice": 17.8756,
+                                "measureUnit": "KWH"
+                              }
+                            ],
+                            "timeOfUsePeriod": "S",
+                            "timeOfUse": [
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "startTime": "1000",
+                                "endTime": "1159"
+                              },
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "startTime": "1500",
+                                "endTime": "1559"
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Shoulder",
+                            "description": "All other times",
+                            "blockRate": [
+                              {
+                                "unitPrice": 31.9734,
+                                "measureUnit": "KWH"
+                              }
+                            ],
+                            "timeOfUsePeriod": "S1",
+                            "timeOfUse": [
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "startTime": "0000",
+                                "endTime": "0559"
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Off Peak",
+                            "description": "12pm - 3pm on all days",
+                            "blockRate": [
+                              {
+                                "unitPrice": 0,
+                                "volume": 24,
+                                "measureUnit": "KWH"
+                              },
+                              {
+                                "unitPrice": 17.8756,
+                                "measureUnit": "KWH"
+                              }
+                            ],
+                            "timeOfUsePeriod": "OP",
+                            "timeOfUse": [
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "startTime": "1200",
+                                "endTime": "1459"
+                              }
+                            ]
+                          }
+                        ],
+                        "blockPeriod": "P1D",
+                        "endDate": "2020-06-30",
+                        "dailySupplyCharge": 163.6828,
+                        "startDate": "2020-07-01"
+                      }
+                    ],
+                    "variation": "We may vary your prices in accordance with our regulatory requirements. If we vary your prices we�ll give you advance notice, usually by email.",
+                    "greenCharge": [
+                      {
+                        "chargeType": "A",
+                        "name": "Green Power Charge",
+                        "description": "100% GreenPower for 1.1c/kWh inc. GST (no discounts apply to GreenPower charges). You can purchase as much, or as little, 100% GreenPower as you like.",
+                        "option": [
+                          {
+                            "pctGreenPower": 100,
+                            "chargeAmount": 0.011
+                          }
+                        ]
+                      }
+                    ],
+                    "onExpiry": "This is an ongoing contract (until you or we end it) with no exit fees.",
+                    "fuelType": "E",
+                    "terms": "This offer is available to customers within the [SA Power Networks] distribution zone with the applicable network tariff and meter configuration, and where Powershop is the retailer responsible for electricity supplied at the premises. For further information in relation to Powershop and this offer - see our full terms and conditions at: powershop.com.au/terms-and-conditions",
+                    "timeDefinition": "LOCAL",
+                    "billFrequency": [
+                      {
+                        "number": 1,
+                        "period": "M"
+                      }
+                    ],
+                    "meterType": [
+                      "Type 4",
+                      "Type 4a",
+                      "Type 5"
+                    ],
+                    "paymentOption": [
+                      "DD",
+                      "CC"
+                    ],
+                    "eligibilityRestriction": [
+                      {
+                        "type": "SM",
+                        "description": "This is a Standing Offer available to residential customers in the [SA Power Networks] Network. Must have a smart meter."
+                      }
+                    ],
+                    "isFixed": false
+                  }
+                ],
+                "planName": "Powershop Solar Sharer Standing Offer",
+                "planStatus": "PUBLISHED",
+                "supplyArea": [
+                  {
+                    "name": "SA Power Networks",
+                    "id": "42"
+                  }
+                ],
+                "batchId": 1221598,
+                "retailerId": "9625",
+                "distributor": "SA Power Networks",
+                "genAvailable": true,
+                "tags": [
+                  "PS FB AER SSO Elec 1226",
+                  "RTOU"
+                ],
+                "customerType": "R",
+                "fuelType": "E",
+                "retailerName": "Powershop",
+                "planId": "PSH1221614SRE1",
+                "retailerCode": "PSH",
+                "state": "SA",
+                "effectiveDate": "2026-12-10"
+              },
+              "planId": "PSH1221614SRE1",
               "postcodes": {
                 "5097": 1
               }
