@@ -22592,7 +22592,6 @@
           "main_api_response": {
             "planId": "ENE379838MRE25",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "benefitPeriod": "1 Year",
@@ -22746,13 +22745,14 @@
                   ]
                 }
               ],
-              "planName": "Flexi Plan",
-              "retailerId": "9637",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "EnergyAustralia",
               "planId": "ENE379838MRE25",
-              "retailerCode": "ENE"
+              "planName": "Flexi Plan",
+              "retailerCode": "ENE",
+              "retailerId": "9637",
+              "retailerName": "EnergyAustralia",
+              "tariffType": "TOU"
             },
             "planType": "E#R#ENE379838MRE25",
             "postcode": 5097,
@@ -22817,8 +22817,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "M",
-                "tariffType": "TOU",
+                "batchId": 1169267,
                 "contract": [
                   {
                     "benefitPeriod": "1 Year",
@@ -23049,18 +23048,26 @@
                     "isFixed": false
                   }
                 ],
+                "customerType": "R",
+                "distributor": "SA Power Networks",
+                "effectiveDate": "2026-10-01",
+                "expiryDate": "2026-12-22",
+                "fuelType": "E",
+                "genAvailable": true,
+                "planId": "ENE379838MRE25",
                 "planName": "Flexi Plan",
                 "planStatus": "PUBLISHED",
+                "planType": "M",
+                "retailerCode": "ENE",
+                "retailerId": "9637",
+                "retailerName": "EnergyAustralia",
+                "state": "SA",
                 "supplyArea": [
                   {
                     "name": "SA Power Networks",
                     "id": "42"
                   }
                 ],
-                "batchId": 1169267,
-                "retailerId": "9637",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "tags": [
                   "SE_BP2H_SA_T7",
                   "BP2H",
@@ -23068,13 +23075,7 @@
                   "T7",
                   "RESI"
                 ],
-                "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "EnergyAustralia",
-                "planId": "ENE379838MRE25",
-                "retailerCode": "ENE",
-                "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "tariffType": "TOU"
               },
               "planId": "ENE379838MRE25",
               "postcodes": {
@@ -23204,7 +23205,6 @@
           "main_api_response": {
             "planId": "ENE676768MRE14",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -23365,13 +23365,14 @@
                   ]
                 }
               ],
-              "planName": "Balance Plan - Third Party Offer",
-              "retailerId": "9637",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "EnergyAustralia",
               "planId": "ENE676768MRE14",
-              "retailerCode": "ENE"
+              "planName": "Balance Plan - Third Party Offer",
+              "retailerCode": "ENE",
+              "retailerId": "9637",
+              "retailerName": "EnergyAustralia",
+              "tariffType": "TOU"
             },
             "planType": "E#R#ENE676768MRE14",
             "postcode": 5097,
@@ -23436,8 +23437,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "M",
-                "tariffType": "TOU",
+                "batchId": 1169267,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -23675,18 +23675,26 @@
                     "isFixed": false
                   }
                 ],
+                "customerType": "R",
+                "distributor": "SA Power Networks",
+                "effectiveDate": "2026-10-01",
+                "expiryDate": "2027-01-11",
+                "fuelType": "E",
+                "genAvailable": true,
+                "planId": "ENE676768MRE14",
                 "planName": "Balance Plan - Third Party Offer",
                 "planStatus": "PUBLISHED",
+                "planType": "M",
+                "retailerCode": "ENE",
+                "retailerId": "9637",
+                "retailerName": "EnergyAustralia",
+                "state": "SA",
                 "supplyArea": [
                   {
                     "name": "SA Power Networks",
                     "id": "42"
                   }
                 ],
-                "batchId": 1169267,
-                "retailerId": "9637",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "tags": [
                   "SE_3PP_SA_T7",
                   "3PP",
@@ -23694,13 +23702,7 @@
                   "T7",
                   "RESI"
                 ],
-                "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "EnergyAustralia",
-                "planId": "ENE676768MRE14",
-                "retailerCode": "ENE",
-                "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "tariffType": "TOU"
               },
               "planId": "ENE676768MRE14",
               "postcodes": {
@@ -24435,7 +24437,6 @@
           "main_api_response": {
             "planId": "ENE681811MRE14",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
                   "pricingModel": "TOU",
@@ -24589,13 +24590,14 @@
                   ]
                 }
               ],
-              "planName": "Rate Fix",
-              "retailerId": "9637",
               "customerType": "R",
               "fuelType": "E",
-              "retailerName": "EnergyAustralia",
               "planId": "ENE681811MRE14",
-              "retailerCode": "ENE"
+              "planName": "Rate Fix",
+              "retailerCode": "ENE",
+              "retailerId": "9637",
+              "retailerName": "EnergyAustralia",
+              "tariffType": "TOU"
             },
             "planType": "E#R#ENE681811MRE14",
             "postcode": 5097,
@@ -24660,8 +24662,7 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "M",
-                "tariffType": "TOU",
+                "batchId": 1169267,
                 "contract": [
                   {
                     "pricingModel": "TOU",
@@ -24891,18 +24892,26 @@
                     "isFixed": true
                   }
                 ],
+                "customerType": "R",
+                "distributor": "SA Power Networks",
+                "effectiveDate": "2026-10-01",
+                "expiryDate": "2026-12-22",
+                "fuelType": "E",
+                "genAvailable": true,
+                "planId": "ENE681811MRE14",
                 "planName": "Rate Fix",
                 "planStatus": "PUBLISHED",
+                "planType": "M",
+                "retailerCode": "ENE",
+                "retailerId": "9637",
+                "retailerName": "EnergyAustralia",
+                "state": "SA",
                 "supplyArea": [
                   {
                     "name": "SA Power Networks",
                     "id": "42"
                   }
                 ],
-                "batchId": 1169267,
-                "retailerId": "9637",
-                "distributor": "SA Power Networks",
-                "genAvailable": true,
                 "tags": [
                   "SE_RF2H_SA_T7",
                   "RF2H",
@@ -24910,13 +24919,7 @@
                   "T7",
                   "RESI"
                 ],
-                "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "EnergyAustralia",
-                "planId": "ENE681811MRE14",
-                "retailerCode": "ENE",
-                "state": "SA",
-                "effectiveDate": "2026-10-01"
+                "tariffType": "TOU"
               },
               "planId": "ENE681811MRE14",
               "postcodes": {
