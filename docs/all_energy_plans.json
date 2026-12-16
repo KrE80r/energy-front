@@ -1,10 +1,10 @@
 {
   "metadata": {
     "postcode": "5097",
-    "total_plans": 175,
-    "filtered_out": 418,
+    "total_plans": 177,
+    "filtered_out": 421,
     "extraction_date": "2025-06-26",
-    "tou_count": 175,
+    "tou_count": 177,
     "sr_count": 0,
     "other_count": 0,
     "filters_applied": "Excluded tariff types: SR, SRCL, TOUCL",
@@ -39402,6 +39402,510 @@
         "raw_plan_data": {
           "eligibility_restrictions": true,
           "has_discounts": true,
+          "distributor": null,
+          "state": null,
+          "postcode": null
+        }
+      },
+      {
+        "plan_id": "ENG1230062MRE1",
+        "plan_name": "SA ENGIE Battery Set and Forget_Extra elec",
+        "retailer_name": "ENGIE",
+        "plan_type": "TOU",
+        "tariff_type": "TOU",
+        "monthly_cost": 130,
+        "quarterly_cost": 390,
+        "annual_cost": 1560,
+        "peak_cost": 0.0,
+        "shoulder_cost": 0.0,
+        "off_peak_cost": 0.0,
+        "daily_supply_charge": 428.571,
+        "detailed_time_blocks": [
+          {
+            "name": "Peak",
+            "description": "06:00 - 10:00; 15:00 - 01:00 (AEST)",
+            "time_of_use_period": "P",
+            "time_periods": [
+              {
+                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                "start_time": "0600",
+                "end_time": "0959"
+              },
+              {
+                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                "start_time": "1500",
+                "end_time": "0059"
+              }
+            ],
+            "rates": [
+              {
+                "unit_price": 0,
+                "unit_price_gst": 0.0,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
+              }
+            ]
+          },
+          {
+            "name": "Off-Peak",
+            "description": "01:00 - 06:00 (AEST)",
+            "time_of_use_period": "OP",
+            "time_periods": [
+              {
+                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                "start_time": "0100",
+                "end_time": "0559"
+              }
+            ],
+            "rates": [
+              {
+                "unit_price": 0,
+                "unit_price_gst": 0.0,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
+              }
+            ]
+          },
+          {
+            "name": "Solar Sponge",
+            "description": "10:00 - 15:00 (AEST)",
+            "time_of_use_period": "S",
+            "time_periods": [
+              {
+                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                "start_time": "1000",
+                "end_time": "1459"
+              }
+            ],
+            "rates": [
+              {
+                "unit_price": 0,
+                "unit_price_gst": 0.0,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
+              }
+            ]
+          }
+        ],
+        "fees": {
+          "move_in_new_connection_fee": null,
+          "paper_bill_fee": 2.2,
+          "payment_processing_fees": [],
+          "late_payment_fee": 12,
+          "disconnection_fee_move_out": null,
+          "disconnection_fee_non_payment": null,
+          "reconnection_fee": 63.712,
+          "other_fees": [],
+          "credit_card_payment_fees": [],
+          "membership_fee": null
+        },
+        "membership_fee_annual": 0,
+        "membership_fee_quarterly": 0,
+        "membership_fee_monthly": 0,
+        "solar_feed_in_rate_r": 0,
+        "payment_options": [
+          "BPay",
+          "Credit Card",
+          "Direct Debit",
+          "PayPal"
+        ],
+        "raw_plan_data_complete": {
+          "main_api_response": {
+            "planId": "ENG1230062MRE1",
+            "planData": {
+              "contract": [
+                {
+                  "benefitPeriod": "Ongoing",
+                  "eligibilityRestriction": [
+                    {
+                      "description": "Your solar system inverter size must be a minimum of 5kW and a maximum of 10kW.",
+                      "type": "SP"
+                    },
+                    {
+                      "description": "You must have a remotely read interval meter (smart meter).",
+                      "type": "SM"
+                    },
+                    {
+                      "description": "You must have an available, continuous, and reliable internet connection to which your eligible battery is connected (excluding 3G & 4G internet connections).",
+                      "information": "Internet",
+                      "type": "OC"
+                    },
+                    {
+                      "description": "You must have an eligible battery with a�minimum�capacity of 10KW installed at your premises.",
+                      "type": "CB"
+                    }
+                  ],
+                  "fee": [
+                    {
+                      "amount": 63.712,
+                      "feeTerm": "F",
+                      "feeType": "RecoF"
+                    },
+                    {
+                      "amount": 2.2,
+                      "feeTerm": "F",
+                      "feeType": "PBF"
+                    },
+                    {
+                      "amount": 12,
+                      "feeTerm": "F",
+                      "feeType": "LPF"
+                    }
+                  ],
+                  "fuelType": "E",
+                  "meterType": [
+                    "Type 4",
+                    "Type 4a"
+                  ],
+                  "networkTariffCode": [
+                    "RTOU"
+                  ],
+                  "networkTariffType": "PT",
+                  "paymentOption": [
+                    "BP",
+                    "CC",
+                    "DD",
+                    "P"
+                  ],
+                  "pricingModel": "TOU",
+                  "solarFit": [
+                    {
+                      "displayName": "Single Rate Solar FiT",
+                      "rate": 0,
+                      "scheme": "OTHER",
+                      "singleTariffPeriod": "P1Y",
+                      "singleTariffRates": [
+                        {
+                          "measureUnit": "KWH",
+                          "rebate": true,
+                          "unitPrice": 0
+                        }
+                      ],
+                      "tariffUType": "singleTariff",
+                      "type": "R"
+                    }
+                  ],
+                  "tariffPeriod": [
+                    {
+                      "blockPeriod": "P1D",
+                      "dailySupplyCharge": 389.61,
+                      "touBlock": [
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 0
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 0
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 0
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "termType": "E"
+                }
+              ],
+              "customerType": "R",
+              "fuelType": "E",
+              "planId": "ENG1230062MRE1",
+              "planName": "SA ENGIE Battery Set and Forget_Extra elec",
+              "retailerCode": "ENG",
+              "retailerId": "25001",
+              "retailerName": "ENGIE",
+              "tariffType": "TOU"
+            },
+            "planType": "E#R#ENG1230062MRE1",
+            "postcode": 5097,
+            "pcr": {
+              "costs": {
+                "electricity": {
+                  "large": {
+                    "monthly": {
+                      "allDiscounts": 130,
+                      "guaranteedDiscount": 130,
+                      "noDiscounts": 130
+                    },
+                    "quarterly": {
+                      "allDiscounts": 390,
+                      "guaranteedDiscount": 390,
+                      "noDiscounts": 390
+                    },
+                    "yearly": {
+                      "allDiscounts": 1560,
+                      "guaranteedDiscount": 1560,
+                      "noDiscounts": 1560
+                    }
+                  },
+                  "medium": {
+                    "monthly": {
+                      "allDiscounts": 130,
+                      "guaranteedDiscount": 130,
+                      "noDiscounts": 130
+                    },
+                    "quarterly": {
+                      "allDiscounts": 390,
+                      "guaranteedDiscount": 390,
+                      "noDiscounts": 390
+                    },
+                    "yearly": {
+                      "allDiscounts": 1560,
+                      "guaranteedDiscount": 1560,
+                      "noDiscounts": 1560
+                    }
+                  },
+                  "small": {
+                    "monthly": {
+                      "allDiscounts": 130,
+                      "guaranteedDiscount": 130,
+                      "noDiscounts": 130
+                    },
+                    "quarterly": {
+                      "allDiscounts": 370,
+                      "guaranteedDiscount": 370,
+                      "noDiscounts": 370
+                    },
+                    "yearly": {
+                      "allDiscounts": 1560,
+                      "guaranteedDiscount": 1560,
+                      "noDiscounts": 1560
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "detailed_api_response": {
+            "data": {
+              "planData": {
+                "batchId": 1230059,
+                "contract": [
+                  {
+                    "additionalFeeInformation": "Additional fees may apply. For information please contact us on 13 88 08.",
+                    "benefitPeriod": "Ongoing",
+                    "billFrequency": [
+                      {
+                        "number": 3,
+                        "period": "M"
+                      },
+                      {
+                        "number": 1,
+                        "period": "M"
+                      }
+                    ],
+                    "coolingOffDays": 10,
+                    "eligibilityRestriction": [
+                      {
+                        "description": "Your solar system inverter size must be a minimum of 5kW and a maximum of 10kW.",
+                        "type": "SP"
+                      },
+                      {
+                        "description": "You must have a remotely read interval meter (smart meter).",
+                        "type": "SM"
+                      },
+                      {
+                        "description": "You must have an available, continuous, and reliable internet connection to which your eligible battery is connected (excluding 3G & 4G internet connections).",
+                        "information": "Internet",
+                        "type": "OC"
+                      },
+                      {
+                        "description": "You must have an eligible battery with a�minimum�capacity of 10KW installed at your premises.",
+                        "type": "CB"
+                      }
+                    ],
+                    "fee": [
+                      {
+                        "amount": 63.712,
+                        "description": "Reconnection (Normal Hours) (Includes GST).",
+                        "feeTerm": "F",
+                        "feeType": "RecoF"
+                      },
+                      {
+                        "amount": 2.2,
+                        "description": "A $2.20 (inc. GST) charge will apply to paper bills sent in the post.",
+                        "feeTerm": "F",
+                        "feeType": "PBF"
+                      },
+                      {
+                        "amount": 12,
+                        "description": "A fee of $12 may apply for payments made after the due date (GST exempt).",
+                        "feeTerm": "F",
+                        "feeType": "LPF"
+                      }
+                    ],
+                    "fuelType": "E",
+                    "isFixed": false,
+                    "meterType": [
+                      "Type 4",
+                      "Type 4a"
+                    ],
+                    "networkTariffCode": [
+                      "RTOU"
+                    ],
+                    "networkTariffType": "PT",
+                    "onExpiry": "Ongoing energy plan until you or we end it. We may end this energy plan at any time by giving you 20 Business Days' notice.",
+                    "paymentOption": [
+                      "BP",
+                      "CC",
+                      "DD",
+                      "P"
+                    ],
+                    "pricingModel": "TOU",
+                    "solarFit": [
+                      {
+                        "description": "ENGIE Market FIT",
+                        "displayName": "Single Rate Solar FiT",
+                        "rate": 0,
+                        "scheme": "OTHER",
+                        "singleTariffPeriod": "P1Y",
+                        "singleTariffRates": [
+                          {
+                            "measureUnit": "KWH",
+                            "rebate": true,
+                            "unitPrice": 0
+                          }
+                        ],
+                        "tariffUType": "singleTariff",
+                        "type": "R"
+                      }
+                    ],
+                    "tariffPeriod": [
+                      {
+                        "blockPeriod": "P1D",
+                        "dailySupplyCharge": 389.61,
+                        "endDate": "2026-12-31",
+                        "startDate": "2026-01-01",
+                        "touBlock": [
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 0
+                              }
+                            ],
+                            "description": "06:00 - 10:00; 15:00 - 01:00 (AEST)",
+                            "name": "Peak",
+                            "timeOfUse": [
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "0959",
+                                "startTime": "0600"
+                              },
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "0059",
+                                "startTime": "1500"
+                              }
+                            ],
+                            "timeOfUsePeriod": "P"
+                          },
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 0
+                              }
+                            ],
+                            "description": "01:00 - 06:00 (AEST)",
+                            "name": "Off-Peak",
+                            "timeOfUse": [
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "0559",
+                                "startTime": "0100"
+                              }
+                            ],
+                            "timeOfUsePeriod": "OP"
+                          },
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 0
+                              }
+                            ],
+                            "description": "10:00 - 15:00 (AEST)",
+                            "name": "Solar Sponge",
+                            "timeOfUse": [
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "1459",
+                                "startTime": "1000"
+                              }
+                            ],
+                            "timeOfUsePeriod": "S"
+                          }
+                        ]
+                      }
+                    ],
+                    "termType": "E",
+                    "terms": "For further details on the information presented in this Plan Information Document, or for full terms and conditions, please visit www.engie.com.au or call ENGIE on 13 88 08. All time-dependent rates (eg. 4pm to 8pm) are billed in AEST. All time-dependent rates (eg. 4pm to 8pm) are billed in AEST.",
+                    "timeDefinition": "AEST",
+                    "variation": "We may vary your rates and charges at any time, including if any underlying information is incorrect, you get a new meter or your distributor changes your tariff. We'll give you advance notice of any change, which may be on your bill."
+                  }
+                ],
+                "customerType": "R",
+                "distributor": "SA Power Networks",
+                "effectiveDate": "2026-12-16",
+                "excludedPostcodes": [
+                  "5960"
+                ],
+                "fuelType": "E",
+                "genAvailable": true,
+                "planId": "ENG1230062MRE1",
+                "planName": "SA ENGIE Battery Set and Forget_Extra elec",
+                "planRef": "PDB_10945_70435",
+                "planStatus": "PUBLISHED",
+                "planType": "M",
+                "retailerCode": "ENG",
+                "retailerId": "25001",
+                "retailerName": "ENGIE",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "id": "42",
+                    "name": "SA Power Networks"
+                  }
+                ],
+                "tags": [
+                  "PDB_10945_70435",
+                  "SEREBSF03",
+                  "SA ENGIE Battery Set and Forget_Extra",
+                  "SERTOUTOUHIG0426B",
+                  "RES TOU|TOU CL"
+                ],
+                "tariffType": "TOU"
+              },
+              "planId": "ENG1230062MRE1",
+              "postcodes": {
+                "5097": 1
+              }
+            }
+          }
+        },
+        "raw_plan_data": {
+          "eligibility_restrictions": true,
+          "has_discounts": false,
           "distributor": null,
           "state": null,
           "postcode": null
@@ -95598,6 +96102,494 @@
         }
       },
       {
+        "plan_id": "SLV1228222MRE1",
+        "plan_name": "Ezi Basic",
+        "retailer_name": "Ezi Power",
+        "plan_type": "TOU",
+        "tariff_type": "TOU",
+        "monthly_cost": 350,
+        "quarterly_cost": 1050,
+        "annual_cost": 4200,
+        "peak_cost": 58.751,
+        "shoulder_cost": 34.01200000000001,
+        "off_peak_cost": 18.744,
+        "daily_supply_charge": 198.00000000000003,
+        "detailed_time_blocks": [
+          {
+            "name": "Peak",
+            "description": "Peak electricity usage charge.",
+            "time_of_use_period": "P",
+            "time_periods": [
+              {
+                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                "start_time": "0600",
+                "end_time": "0959"
+              },
+              {
+                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                "start_time": "1600",
+                "end_time": "2359"
+              }
+            ],
+            "rates": [
+              {
+                "unit_price": 53.41,
+                "unit_price_gst": 58.751,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
+              }
+            ]
+          },
+          {
+            "name": "Solar soak",
+            "description": "Solar soak electricity usage charge.",
+            "time_of_use_period": "S",
+            "time_periods": [
+              {
+                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                "start_time": "1000",
+                "end_time": "1559"
+              }
+            ],
+            "rates": [
+              {
+                "unit_price": 30.92,
+                "unit_price_gst": 34.01200000000001,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
+              }
+            ]
+          },
+          {
+            "name": "Off peak",
+            "description": "Off peak electricity usage charge.",
+            "time_of_use_period": "OP",
+            "time_periods": [
+              {
+                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                "start_time": "0000",
+                "end_time": "0559"
+              }
+            ],
+            "rates": [
+              {
+                "unit_price": 17.04,
+                "unit_price_gst": 18.744,
+                "measure_unit": "KWH",
+                "rate_type": null,
+                "start_usage": 0,
+                "end_usage": null
+              }
+            ]
+          }
+        ],
+        "fees": {
+          "move_in_new_connection_fee": 50,
+          "paper_bill_fee": 1.8,
+          "payment_processing_fees": [],
+          "late_payment_fee": null,
+          "disconnection_fee_move_out": null,
+          "disconnection_fee_non_payment": null,
+          "reconnection_fee": null,
+          "other_fees": [],
+          "credit_card_payment_fees": [],
+          "membership_fee": null
+        },
+        "membership_fee_annual": 0,
+        "membership_fee_quarterly": 0,
+        "membership_fee_monthly": 0,
+        "solar_feed_in_rate_r": 2,
+        "payment_options": [
+          "PayPal",
+          "Direct Debit",
+          "Credit Card",
+          "BPay"
+        ],
+        "raw_plan_data_complete": {
+          "main_api_response": {
+            "planId": "SLV1228222MRE1",
+            "planData": {
+              "contract": [
+                {
+                  "benefitPeriod": "Ongoing",
+                  "eligibilityRestriction": [
+                    {
+                      "description": "This time of use plan is available to eligible customers with a compatible smart meter.",
+                      "type": "SM"
+                    }
+                  ],
+                  "fee": [
+                    {
+                      "amount": 50,
+                      "feeTerm": "F",
+                      "feeType": "DiscoF"
+                    },
+                    {
+                      "amount": 50,
+                      "feeTerm": "F",
+                      "feeType": "ConnF"
+                    },
+                    {
+                      "amount": 15,
+                      "feeTerm": "F",
+                      "feeType": "ChDF"
+                    },
+                    {
+                      "amount": 15,
+                      "feeTerm": "F",
+                      "feeType": "DDF"
+                    },
+                    {
+                      "amount": 1.8,
+                      "feeTerm": "F",
+                      "feeType": "PBF"
+                    }
+                  ],
+                  "fuelType": "E",
+                  "meterType": [
+                    "Type 4",
+                    "Type 4a"
+                  ],
+                  "networkTariffType": "IS",
+                  "paymentOption": [
+                    "P",
+                    "DD",
+                    "CC",
+                    "BP"
+                  ],
+                  "pricingModel": "TOU",
+                  "solarFit": [
+                    {
+                      "displayName": "Solar feed-in tariff",
+                      "endDate": "2028-06-30",
+                      "rate": 2,
+                      "scheme": "OTHER",
+                      "singleTariffPeriod": "P1Y",
+                      "singleTariffRates": [
+                        {
+                          "measureUnit": "KWH",
+                          "rebate": true,
+                          "unitPrice": 2
+                        }
+                      ],
+                      "startDate": "2026-07-01",
+                      "tariffUType": "singleTariff",
+                      "type": "R"
+                    }
+                  ],
+                  "tariffPeriod": [
+                    {
+                      "blockPeriod": "P1D",
+                      "dailySupplyCharge": 180,
+                      "touBlock": [
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 53.41
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 30.92
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 17.04
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "termType": "N"
+                }
+              ],
+              "customerType": "R",
+              "fuelType": "E",
+              "planId": "SLV1228222MRE1",
+              "planName": "Ezi Basic",
+              "retailerCode": "SLV",
+              "retailerId": "25017",
+              "retailerName": "Ezi Power",
+              "tariffType": "TOU"
+            },
+            "planType": "E#R#SLV1228222MRE1",
+            "postcode": 5097,
+            "pcr": {
+              "costs": {
+                "electricity": {
+                  "large": {
+                    "monthly": {
+                      "allDiscounts": 350,
+                      "guaranteedDiscount": 350,
+                      "noDiscounts": 350
+                    },
+                    "quarterly": {
+                      "allDiscounts": 1050,
+                      "guaranteedDiscount": 1050,
+                      "noDiscounts": 1050
+                    },
+                    "yearly": {
+                      "allDiscounts": 4200,
+                      "guaranteedDiscount": 4200,
+                      "noDiscounts": 4200
+                    }
+                  },
+                  "medium": {
+                    "monthly": {
+                      "allDiscounts": 260,
+                      "guaranteedDiscount": 260,
+                      "noDiscounts": 260
+                    },
+                    "quarterly": {
+                      "allDiscounts": 770,
+                      "guaranteedDiscount": 770,
+                      "noDiscounts": 770
+                    },
+                    "yearly": {
+                      "allDiscounts": 3110,
+                      "guaranteedDiscount": 3110,
+                      "noDiscounts": 3110
+                    }
+                  },
+                  "small": {
+                    "monthly": {
+                      "allDiscounts": 170,
+                      "guaranteedDiscount": 170,
+                      "noDiscounts": 170
+                    },
+                    "quarterly": {
+                      "allDiscounts": 490,
+                      "guaranteedDiscount": 490,
+                      "noDiscounts": 490
+                    },
+                    "yearly": {
+                      "allDiscounts": 2040,
+                      "guaranteedDiscount": 2040,
+                      "noDiscounts": 2040
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "detailed_api_response": {
+            "data": {
+              "planData": {
+                "batchId": 1228221,
+                "contract": [
+                  {
+                    "additionalFeeInformation": "Additional fees may apply. See https://www.ezipower.com.au/pay-my-bills/ or contact Ezi Power on 1800 848 972 for details.",
+                    "benefitPeriod": "Ongoing",
+                    "billFrequency": [
+                      {
+                        "number": 1,
+                        "period": "M"
+                      },
+                      {
+                        "number": 3,
+                        "period": "M"
+                      }
+                    ],
+                    "coolingOffDays": 10,
+                    "eligibilityRestriction": [
+                      {
+                        "description": "This time of use plan is available to eligible customers with a compatible smart meter.",
+                        "type": "SM"
+                      }
+                    ],
+                    "fee": [
+                      {
+                        "amount": 50,
+                        "description": "Disconnection fee (inc. GST), applies for move-out or disconnection requests",
+                        "feeTerm": "F",
+                        "feeType": "DiscoF"
+                      },
+                      {
+                        "amount": 50,
+                        "description": "Connection fee (inc. GST), only applies for move-in requests",
+                        "feeTerm": "F",
+                        "feeType": "ConnF"
+                      },
+                      {
+                        "amount": 15,
+                        "description": "Cheque dishonour payment fee (inc. GST)",
+                        "feeTerm": "F",
+                        "feeType": "ChDF"
+                      },
+                      {
+                        "amount": 15,
+                        "description": "Direct debit dishonour payment fee (inc. GST)",
+                        "feeTerm": "F",
+                        "feeType": "DDF"
+                      },
+                      {
+                        "amount": 1.8,
+                        "description": "$1.80 (inc. GST) paper bill fee may apply for each paper bill.",
+                        "feeTerm": "F",
+                        "feeType": "PBF"
+                      }
+                    ],
+                    "fuelType": "E",
+                    "isFixed": false,
+                    "meterType": [
+                      "Type 4",
+                      "Type 4a"
+                    ],
+                    "networkTariffType": "IS",
+                    "onExpiry": "The market contract continues on an ongoing basis until ended in accordance with the contract terms. Ezi Power will notify the customer of any replacement plan or changes.",
+                    "paymentOption": [
+                      "P",
+                      "DD",
+                      "CC",
+                      "BP"
+                    ],
+                    "pricingModel": "TOU",
+                    "solarFit": [
+                      {
+                        "description": "Retailer solar feed-in tariff of 2.00 cents per kWh for exported electricity.",
+                        "displayName": "Solar feed-in tariff",
+                        "endDate": "2028-06-30",
+                        "rate": 2,
+                        "scheme": "OTHER",
+                        "singleTariffPeriod": "P1Y",
+                        "singleTariffRates": [
+                          {
+                            "measureUnit": "KWH",
+                            "rebate": true,
+                            "unitPrice": 2
+                          }
+                        ],
+                        "startDate": "2026-07-01",
+                        "tariffUType": "singleTariff",
+                        "type": "R"
+                      }
+                    ],
+                    "tariffPeriod": [
+                      {
+                        "blockPeriod": "P1D",
+                        "dailySupplyCharge": 180,
+                        "endDate": "2028-06-30",
+                        "startDate": "2026-07-01",
+                        "touBlock": [
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 53.41
+                              }
+                            ],
+                            "description": "Peak electricity usage charge.",
+                            "name": "Peak",
+                            "timeOfUse": [
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "0959",
+                                "startTime": "0600"
+                              },
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "2359",
+                                "startTime": "1600"
+                              }
+                            ],
+                            "timeOfUsePeriod": "P"
+                          },
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 30.92
+                              }
+                            ],
+                            "description": "Solar soak electricity usage charge.",
+                            "name": "Solar soak",
+                            "timeOfUse": [
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "1559",
+                                "startTime": "1000"
+                              }
+                            ],
+                            "timeOfUsePeriod": "S"
+                          },
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 17.04
+                              }
+                            ],
+                            "description": "Off peak electricity usage charge.",
+                            "name": "Off peak",
+                            "timeOfUse": [
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "0559",
+                                "startTime": "0000"
+                              }
+                            ],
+                            "timeOfUsePeriod": "OP"
+                          }
+                        ]
+                      }
+                    ],
+                    "termType": "N",
+                    "terms": "Full Ezi Power terms and conditions and customer policies are available at https://www.ezipower.com.au/ezi-power/help-center/. Contact 1800 848 972 or customerservice@ezipower.com.au for plan information.",
+                    "timeDefinition": "LOCAL",
+                    "variation": "Prices are variable. Ezi Power will give at least 5 business days' notice before a price change takes effect, subject to applicable energy laws."
+                  }
+                ],
+                "customerType": "R",
+                "distributor": "SA Power Networks",
+                "effectiveDate": "2026-12-15",
+                "expiryDate": "2028-06-30",
+                "fuelType": "E",
+                "genAvailable": true,
+                "planId": "SLV1228222MRE1",
+                "planName": "Ezi Basic",
+                "planStatus": "PUBLISHED",
+                "planType": "M",
+                "retailerCode": "SLV",
+                "retailerId": "25017",
+                "retailerName": "Ezi Power",
+                "state": "SA",
+                "supplyArea": [
+                  {
+                    "id": "42",
+                    "name": "SA Power Networks"
+                  }
+                ],
+                "tariffType": "TOU"
+              },
+              "planId": "SLV1228222MRE1",
+              "postcodes": {
+                "5097": 1
+              }
+            }
+          }
+        },
+        "raw_plan_data": {
+          "eligibility_restrictions": true,
+          "has_discounts": false,
+          "distributor": null,
+          "state": null,
+          "postcode": null
+        }
+      },
+      {
         "plan_id": "SUM1122214SRE3",
         "plan_name": "Sumo Standing Offer",
         "retailer_name": "Sumo",
@@ -96514,18 +97506,18 @@
         }
       },
       {
-        "plan_id": "SUM1176019MRE4",
-        "plan_name": "Sumo Stobie",
+        "plan_id": "SUM1228263MRE1",
+        "plan_name": "Sumo Summer Saver",
         "retailer_name": "Sumo",
         "plan_type": "TOU",
         "tariff_type": "TOU",
-        "monthly_cost": 320,
-        "quarterly_cost": 950,
-        "annual_cost": 3830,
-        "peak_cost": 52.844,
-        "shoulder_cost": 30.591,
-        "off_peak_cost": 16.016000000000002,
-        "daily_supply_charge": 169.24600000000004,
+        "monthly_cost": 270,
+        "quarterly_cost": 800,
+        "annual_cost": 3220,
+        "peak_cost": 44.385000000000005,
+        "shoulder_cost": 25.696,
+        "off_peak_cost": 13.453000000000001,
+        "daily_supply_charge": 143.858,
         "detailed_time_blocks": [
           {
             "name": "Peak",
@@ -96545,8 +97537,8 @@
             ],
             "rates": [
               {
-                "unit_price": 48.04,
-                "unit_price_gst": 52.844,
+                "unit_price": 40.35,
+                "unit_price_gst": 44.385000000000005,
                 "measure_unit": "KWH",
                 "rate_type": null,
                 "start_usage": 0,
@@ -96567,8 +97559,8 @@
             ],
             "rates": [
               {
-                "unit_price": 27.81,
-                "unit_price_gst": 30.591,
+                "unit_price": 23.36,
+                "unit_price_gst": 25.696,
                 "measure_unit": "KWH",
                 "rate_type": null,
                 "start_usage": 0,
@@ -96589,8 +97581,8 @@
             ],
             "rates": [
               {
-                "unit_price": 14.56,
-                "unit_price_gst": 16.016000000000002,
+                "unit_price": 12.23,
+                "unit_price_gst": 13.453000000000001,
                 "measure_unit": "KWH",
                 "rate_type": null,
                 "start_usage": 0,
@@ -96600,7 +97592,7 @@
           }
         ],
         "fees": {
-          "move_in_new_connection_fee": 22.176,
+          "move_in_new_connection_fee": null,
           "paper_bill_fee": null,
           "payment_processing_fees": [],
           "late_payment_fee": null,
@@ -96624,75 +97616,18 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "SUM1176019MRE4",
+            "planId": "SUM1228263MRE1",
             "planData": {
-              "tariffType": "TOU",
               "contract": [
                 {
-                  "pricingModel": "TOU",
-                  "solarFit": [
+                  "eligibilityRestriction": [
                     {
-                      "tariffUType": "singleTariff",
-                      "scheme": "OTHER",
-                      "endDate": "2026-12-31",
-                      "rate": 0,
-                      "singleTariffRates": [
-                        {
-                          "unitPrice": 0,
-                          "measureUnit": "KWH",
-                          "rebate": true
-                        }
-                      ],
-                      "displayName": "Sumo Zero Feed-In: Single Rate Feed In Tariff",
-                      "type": "R",
-                      "singleTariffPeriod": "P1D",
-                      "startDate": "2026-04-01"
-                    }
-                  ],
-                  "fee": [
+                      "description": "Available to new customers setting up a Sumo residential account who meet our credit requirements (a satisfactory credit check).",
+                      "type": "SN"
+                    },
                     {
-                      "amount": 22.176,
-                      "feeType": "ConnF",
-                      "feeTerm": "F"
-                    }
-                  ],
-                  "termType": "N",
-                  "networkTariffType": "IS",
-                  "tariffPeriod": [
-                    {
-                      "touBlock": [
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 48.04,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        },
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 27.81,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        },
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 14.56,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        }
-                      ],
-                      "blockPeriod": "P1D",
-                      "dailySupplyCharge": 153.86
-                    }
-                  ],
-                  "incentive": [
-                    {
-                      "name": "$170 (incl.GST) sign-up credit"
+                      "description": "Offer only available to customers who sign up via the Sumo website.",
+                      "type": "SO"
                     }
                   ],
                   "fuelType": "E",
@@ -96702,6 +97637,7 @@
                     "Type 5",
                     "Type 6"
                   ],
+                  "networkTariffType": "IS",
                   "paymentOption": [
                     "DD",
                     "CC",
@@ -96709,80 +97645,124 @@
                     "P",
                     "CP"
                   ],
-                  "eligibilityRestriction": [
+                  "pricingModel": "TOU",
+                  "solarFit": [
                     {
-                      "type": "SN",
-                      "description": "Available to new customers setting up a Sumo residential account who meet our credit requirements (a satisfactory credit check)."
-                    },
-                    {
-                      "type": "SO",
-                      "description": "Offer only available to customers who sign up via the Sumo website"
+                      "displayName": "Sumo Zero Feed-In: Single Rate Feed In Tariff",
+                      "endDate": "2026-12-31",
+                      "rate": 0,
+                      "scheme": "OTHER",
+                      "singleTariffPeriod": "P1D",
+                      "singleTariffRates": [
+                        {
+                          "measureUnit": "KWH",
+                          "rebate": true,
+                          "unitPrice": 0
+                        }
+                      ],
+                      "startDate": "2026-04-01",
+                      "tariffUType": "singleTariff",
+                      "type": "R"
                     }
-                  ]
+                  ],
+                  "tariffPeriod": [
+                    {
+                      "blockPeriod": "P1D",
+                      "dailySupplyCharge": 130.78,
+                      "touBlock": [
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 40.35
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 23.36
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 12.23
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "termType": "N"
                 }
               ],
-              "planName": "Sumo Stobie",
-              "retailerId": "544846",
               "customerType": "R",
               "fuelType": "E",
+              "planId": "SUM1228263MRE1",
+              "planName": "Sumo Summer Saver",
+              "retailerCode": "SUM",
+              "retailerId": "544846",
               "retailerName": "Sumo",
-              "planId": "SUM1176019MRE4",
-              "retailerCode": "SUM"
+              "tariffType": "TOU"
             },
-            "planType": "E#R#SUM1176019MRE4",
+            "planType": "E#R#SUM1228263MRE1",
             "postcode": 5097,
             "pcr": {
               "costs": {
                 "electricity": {
                   "large": {
                     "monthly": {
-                      "allDiscounts": 320,
-                      "guaranteedDiscount": 320,
-                      "noDiscounts": 320
+                      "allDiscounts": 270,
+                      "guaranteedDiscount": 270,
+                      "noDiscounts": 270
                     },
                     "quarterly": {
-                      "allDiscounts": 950,
-                      "guaranteedDiscount": 950,
-                      "noDiscounts": 950
+                      "allDiscounts": 800,
+                      "guaranteedDiscount": 800,
+                      "noDiscounts": 800
                     },
                     "yearly": {
-                      "allDiscounts": 3830,
-                      "guaranteedDiscount": 3830,
-                      "noDiscounts": 3830
+                      "allDiscounts": 3220,
+                      "guaranteedDiscount": 3220,
+                      "noDiscounts": 3220
                     }
                   },
                   "medium": {
                     "monthly": {
-                      "allDiscounts": 240,
-                      "guaranteedDiscount": 240,
-                      "noDiscounts": 240
+                      "allDiscounts": 200,
+                      "guaranteedDiscount": 200,
+                      "noDiscounts": 200
                     },
                     "quarterly": {
-                      "allDiscounts": 700,
-                      "guaranteedDiscount": 700,
-                      "noDiscounts": 700
+                      "allDiscounts": 590,
+                      "guaranteedDiscount": 590,
+                      "noDiscounts": 590
                     },
                     "yearly": {
-                      "allDiscounts": 2820,
-                      "guaranteedDiscount": 2820,
-                      "noDiscounts": 2820
+                      "allDiscounts": 2380,
+                      "guaranteedDiscount": 2380,
+                      "noDiscounts": 2380
                     }
                   },
                   "small": {
                     "monthly": {
-                      "allDiscounts": 150,
-                      "guaranteedDiscount": 150,
-                      "noDiscounts": 150
+                      "allDiscounts": 130,
+                      "guaranteedDiscount": 130,
+                      "noDiscounts": 130
                     },
                     "quarterly": {
-                      "allDiscounts": 440,
-                      "guaranteedDiscount": 440,
-                      "noDiscounts": 440
+                      "allDiscounts": 370,
+                      "guaranteedDiscount": 370,
+                      "noDiscounts": 370
                     },
                     "yearly": {
-                      "allDiscounts": 1830,
-                      "guaranteedDiscount": 1830,
-                      "noDiscounts": 1830
+                      "allDiscounts": 1550,
+                      "guaranteedDiscount": 1550,
+                      "noDiscounts": 1550
                     }
                   }
                 }
@@ -96792,124 +97772,10 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "planType": "M",
-                "tariffType": "TOU",
-                "planRef": "SUM_98_7668",
+                "batchId": 1228249,
                 "contract": [
                   {
-                    "pricingModel": "TOU",
-                    "coolingOffDays": 10,
-                    "solarFit": [
-                      {
-                        "tariffUType": "singleTariff",
-                        "scheme": "OTHER",
-                        "endDate": "2026-12-31",
-                        "rate": 0,
-                        "singleTariffRates": [
-                          {
-                            "unitPrice": 0,
-                            "measureUnit": "KWH",
-                            "rebate": true
-                          }
-                        ],
-                        "displayName": "Sumo Zero Feed-In: Single Rate Feed In Tariff",
-                        "description": "All kWh/day | Sumo Zero Feed-In",
-                        "type": "R",
-                        "singleTariffPeriod": "P1D",
-                        "startDate": "2026-04-01"
-                      }
-                    ],
                     "additionalFeeInformation": "We may pass through any fee imposed by your distributor in relation to services performed at your supply address.",
-                    "fee": [
-                      {
-                        "description": "Connection fee",
-                        "amount": 22.176,
-                        "feeType": "ConnF",
-                        "feeTerm": "F"
-                      }
-                    ],
-                    "termType": "N",
-                    "networkTariffType": "IS",
-                    "tariffPeriod": [
-                      {
-                        "touBlock": [
-                          {
-                            "name": "Peak",
-                            "description": "06:00 - 10:00; 16:00 - 24:00",
-                            "blockRate": [
-                              {
-                                "unitPrice": 48.04,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "P",
-                            "timeOfUse": [
-                              {
-                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
-                                "startTime": "0600",
-                                "endTime": "0959"
-                              },
-                              {
-                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
-                                "startTime": "1600",
-                                "endTime": "2359"
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Off peak",
-                            "description": "00:00 - 06:00",
-                            "blockRate": [
-                              {
-                                "unitPrice": 27.81,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "OP",
-                            "timeOfUse": [
-                              {
-                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
-                                "startTime": "0000",
-                                "endTime": "0559"
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Solar sponge",
-                            "description": "10:00 - 16:00",
-                            "blockRate": [
-                              {
-                                "unitPrice": 14.56,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "S",
-                            "timeOfUse": [
-                              {
-                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
-                                "startTime": "1000",
-                                "endTime": "1559"
-                              }
-                            ]
-                          }
-                        ],
-                        "blockPeriod": "P1D",
-                        "endDate": "2026-12-31",
-                        "dailySupplyCharge": 153.86,
-                        "startDate": "2026-01-01"
-                      }
-                    ],
-                    "variation": "Prices, fees and charges are subject to change. For increases, notice will be at least 5 business days prior, for decreases, the notice will be issued as soon as practicable and no later than your next invoice.",
-                    "onExpiry": "Your contract is ongoing until it is ended by you or us.",
-                    "incentive": [
-                      {
-                        "name": "$170 (incl.GST) sign-up credit",
-                        "description": "This offer includes a sign-up credit of $170 (incl. GST) for new customers setting up a Sumo residential account. If eligible, this credit will be applied to the account once it has been active for six (6) months. Terms and Conditions apply, see https://view.sumo.com.au/sb7zd5."
-                      }
-                    ],
-                    "fuelType": "E",
-                    "terms": "Please refer to our website for full terms and conditions: https://www.sumo.com.au/help-and-support/terms-and-conditions/sumo-terms-and-conditions.",
-                    "timeDefinition": "LOCAL",
                     "billFrequency": [
                       {
                         "number": 1,
@@ -96920,12 +97786,27 @@
                         "period": "M"
                       }
                     ],
+                    "coolingOffDays": 10,
+                    "eligibilityRestriction": [
+                      {
+                        "description": "Available to new customers setting up a Sumo residential account who meet our credit requirements (a satisfactory credit check).",
+                        "type": "SN"
+                      },
+                      {
+                        "description": "Offer only available to customers who sign up via the Sumo website.",
+                        "type": "SO"
+                      }
+                    ],
+                    "fuelType": "E",
+                    "isFixed": false,
                     "meterType": [
                       "Type 4",
                       "Type 4a",
                       "Type 5",
                       "Type 6"
                     ],
+                    "networkTariffType": "IS",
+                    "onExpiry": "Your contract is ongoing until it is ended by you or us.",
                     "paymentOption": [
                       "DD",
                       "CC",
@@ -96933,38 +97814,123 @@
                       "P",
                       "CP"
                     ],
-                    "eligibilityRestriction": [
+                    "pricingModel": "TOU",
+                    "solarFit": [
                       {
-                        "type": "SN",
-                        "description": "Available to new customers setting up a Sumo residential account who meet our credit requirements (a satisfactory credit check)."
-                      },
-                      {
-                        "type": "SO",
-                        "description": "Offer only available to customers who sign up via the Sumo website"
+                        "description": "All kWh/day | Sumo Zero Feed-In",
+                        "displayName": "Sumo Zero Feed-In: Single Rate Feed In Tariff",
+                        "endDate": "2026-12-31",
+                        "rate": 0,
+                        "scheme": "OTHER",
+                        "singleTariffPeriod": "P1D",
+                        "singleTariffRates": [
+                          {
+                            "measureUnit": "KWH",
+                            "rebate": true,
+                            "unitPrice": 0
+                          }
+                        ],
+                        "startDate": "2026-04-01",
+                        "tariffUType": "singleTariff",
+                        "type": "R"
                       }
                     ],
-                    "isFixed": false
+                    "tariffPeriod": [
+                      {
+                        "blockPeriod": "P1D",
+                        "dailySupplyCharge": 130.78,
+                        "endDate": "2026-12-31",
+                        "startDate": "2026-01-01",
+                        "touBlock": [
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 40.35
+                              }
+                            ],
+                            "description": "06:00 - 10:00; 16:00 - 24:00",
+                            "name": "Peak",
+                            "timeOfUse": [
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "0959",
+                                "startTime": "0600"
+                              },
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "2359",
+                                "startTime": "1600"
+                              }
+                            ],
+                            "timeOfUsePeriod": "P"
+                          },
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 23.36
+                              }
+                            ],
+                            "description": "00:00 - 06:00",
+                            "name": "Off peak",
+                            "timeOfUse": [
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "0559",
+                                "startTime": "0000"
+                              }
+                            ],
+                            "timeOfUsePeriod": "OP"
+                          },
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 12.23
+                              }
+                            ],
+                            "description": "10:00 - 16:00",
+                            "name": "Solar sponge",
+                            "timeOfUse": [
+                              {
+                                "days": "MON|TUE|WED|THU|FRI|SAT|SUN",
+                                "endTime": "1559",
+                                "startTime": "1000"
+                              }
+                            ],
+                            "timeOfUsePeriod": "S"
+                          }
+                        ]
+                      }
+                    ],
+                    "termType": "N",
+                    "terms": "Please refer to our website for full terms and conditions: https://www.sumo.com.au/help-and-support/terms-and-conditions/sumo-terms-and-conditions.",
+                    "timeDefinition": "LOCAL",
+                    "variation": "Prices, fees and charges are subject to change. For increases, notice will be at least 5 business days prior, for decreases, the notice will be issued as soon as practicable and no later than your next invoice."
                   }
                 ],
-                "planName": "Sumo Stobie",
+                "customerType": "R",
+                "effectiveDate": "2026-12-16",
+                "fuelType": "E",
+                "genAvailable": true,
+                "planId": "SUM1228263MRE1",
+                "planName": "Sumo Summer Saver",
+                "planRef": "SUM_135_9049",
                 "planStatus": "PUBLISHED",
+                "planType": "M",
+                "retailerCode": "SUM",
+                "retailerId": "544846",
+                "retailerName": "Sumo",
                 "supplyArea": [
                   {
-                    "name": "SA Power Networks",
-                    "id": "42"
+                    "id": "42",
+                    "name": "SA Power Networks"
                   }
                 ],
-                "batchId": 1221822,
-                "retailerId": "544846",
-                "genAvailable": true,
-                "customerType": "R",
-                "fuelType": "E",
-                "retailerName": "Sumo",
-                "planId": "SUM1176019MRE4",
-                "retailerCode": "SUM",
-                "effectiveDate": "2026-11-30"
+                "tariffType": "TOU"
               },
-              "planId": "SUM1176019MRE4",
+              "planId": "SUM1228263MRE1",
               "postcodes": {
                 "5097": 1
               }
