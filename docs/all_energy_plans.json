@@ -22480,7 +22480,7 @@
         }
       },
       {
-        "plan_id": "ENE379838MRE25",
+        "plan_id": "ENE379838MRE26",
         "plan_name": "Flexi Plan",
         "retailer_name": "EnergyAustralia",
         "plan_type": "TOU",
@@ -22590,133 +22590,48 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "ENE379838MRE25",
+            "planId": "ENE379838MRE26",
             "planData": {
               "contract": [
                 {
                   "benefitPeriod": "1 Year",
-                  "pricingModel": "TOU",
-                  "solarFit": [
+                  "discount": [
                     {
-                      "tariffUType": "singleTariff",
-                      "scheme": "OTHER",
-                      "rate": 3,
-                      "singleTariffRates": [
-                        {
-                          "unitPrice": 3,
-                          "rebate": true,
-                          "measureUnit": "KWH"
-                        }
-                      ],
-                      "displayName": "Retailer Feed-in-Tariff",
-                      "type": "R",
-                      "singleTariffPeriod": "P1Y"
-                    },
-                    {
-                      "tariffUType": "singleTariff",
-                      "scheme": "OTHER",
-                      "singleTariffRates": [
-                        {
-                          "unitPrice": 44,
-                          "measureUnit": "KWH",
-                          "rebate": true
-                        }
-                      ],
-                      "rate": 44,
-                      "displayName": "Government Regulated Feed-in-Tariff",
-                      "type": "G",
-                      "singleTariffPeriod": "P1Y"
-                    },
-                    {
-                      "tariffUType": "singleTariff",
-                      "scheme": "OTHER",
-                      "rate": 44,
-                      "singleTariffRates": [
-                        {
-                          "unitPrice": 44,
-                          "measureUnit": "KWH",
-                          "rebate": true
-                        }
-                      ],
-                      "displayName": "Government Regulated Feed-in-Tariff",
-                      "type": "G",
-                      "singleTariffPeriod": "P1Y"
+                      "category": "O",
+                      "discountPercent": 15,
+                      "method": "B",
+                      "name": "Guaranteed discount",
+                      "type": "U"
                     }
                   ],
                   "fee": [
                     {
                       "amount": 66.54,
-                      "feeType": "DiscoF",
-                      "feeTerm": "F"
+                      "feeTerm": "F",
+                      "feeType": "DiscoF"
                     },
                     {
                       "amount": 66.54,
-                      "feeType": "RecoF",
-                      "feeTerm": "F"
+                      "feeTerm": "F",
+                      "feeType": "RecoF"
                     },
                     {
                       "amount": 66.54,
-                      "feeType": "ConnF",
-                      "feeTerm": "F"
+                      "feeTerm": "F",
+                      "feeType": "ConnF"
                     },
                     {
                       "amount": 12,
-                      "feeType": "LPF",
-                      "feeTerm": "F"
+                      "feeTerm": "F",
+                      "feeType": "LPF"
                     },
                     {
                       "amount": 1.69,
-                      "feeType": "PBF",
-                      "feeTerm": "F"
+                      "feeTerm": "F",
+                      "feeType": "PBF"
                     }
                   ],
-                  "networkTariffCode": [
-                    "RTOU",
-                    "RTOUNE"
-                  ],
-                  "termType": "E",
-                  "discount": [
-                    {
-                      "name": "Guaranteed discount",
-                      "discountPercent": 7,
-                      "type": "U",
-                      "method": "B",
-                      "category": "O"
-                    }
-                  ],
-                  "networkTariffType": "PT",
-                  "tariffPeriod": [
-                    {
-                      "touBlock": [
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 51.1107,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        },
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 29.5914,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        },
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 15.4937,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        }
-                      ],
-                      "blockPeriod": "P1D",
-                      "dailySupplyCharge": 163.682
-                    }
-                  ],
+                  "fuelType": "E",
                   "greenCharge": [
                     {
                       "chargeType": "A"
@@ -22730,83 +22645,168 @@
                       "name": "PowerResponse program rebate"
                     }
                   ],
-                  "fuelType": "E",
                   "meterType": [
                     "Type 4",
                     "Type 4a",
                     "Type 5"
                   ],
+                  "networkTariffCode": [
+                    "RTOU",
+                    "RTOUNE"
+                  ],
+                  "networkTariffType": "PT",
                   "paymentOption": [
                     "P",
                     "DD",
                     "BP",
                     "CC",
                     "CP"
-                  ]
+                  ],
+                  "pricingModel": "TOU",
+                  "solarFit": [
+                    {
+                      "displayName": "Retailer Feed-in-Tariff",
+                      "rate": 3,
+                      "scheme": "OTHER",
+                      "singleTariffPeriod": "P1Y",
+                      "singleTariffRates": [
+                        {
+                          "measureUnit": "KWH",
+                          "rebate": true,
+                          "unitPrice": 3
+                        }
+                      ],
+                      "tariffUType": "singleTariff",
+                      "type": "R"
+                    },
+                    {
+                      "displayName": "Government Regulated Feed-in-Tariff",
+                      "rate": 44,
+                      "scheme": "OTHER",
+                      "singleTariffPeriod": "P1Y",
+                      "singleTariffRates": [
+                        {
+                          "measureUnit": "KWH",
+                          "rebate": true,
+                          "unitPrice": 44
+                        }
+                      ],
+                      "tariffUType": "singleTariff",
+                      "type": "G"
+                    },
+                    {
+                      "displayName": "Government Regulated Feed-in-Tariff",
+                      "rate": 44,
+                      "scheme": "OTHER",
+                      "singleTariffPeriod": "P1Y",
+                      "singleTariffRates": [
+                        {
+                          "measureUnit": "KWH",
+                          "rebate": true,
+                          "unitPrice": 44
+                        }
+                      ],
+                      "tariffUType": "singleTariff",
+                      "type": "G"
+                    }
+                  ],
+                  "tariffPeriod": [
+                    {
+                      "blockPeriod": "P1D",
+                      "dailySupplyCharge": 163.682,
+                      "touBlock": [
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 51.1107
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 29.5914
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 15.4937
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "termType": "E"
                 }
               ],
               "customerType": "R",
               "fuelType": "E",
-              "planId": "ENE379838MRE25",
+              "planId": "ENE379838MRE26",
               "planName": "Flexi Plan",
               "retailerCode": "ENE",
               "retailerId": "9637",
               "retailerName": "EnergyAustralia",
               "tariffType": "TOU"
             },
-            "planType": "E#R#ENE379838MRE25",
+            "planType": "E#R#ENE379838MRE26",
             "postcode": 5097,
             "pcr": {
               "costs": {
                 "electricity": {
                   "large": {
                     "monthly": {
-                      "allDiscounts": 320,
-                      "guaranteedDiscount": 320,
+                      "allDiscounts": 290,
+                      "guaranteedDiscount": 290,
                       "noDiscounts": 340
                     },
                     "quarterly": {
-                      "allDiscounts": 940,
-                      "guaranteedDiscount": 940,
+                      "allDiscounts": 860,
+                      "guaranteedDiscount": 860,
                       "noDiscounts": 1010
                     },
                     "yearly": {
-                      "allDiscounts": 3790,
-                      "guaranteedDiscount": 3790,
+                      "allDiscounts": 3460,
+                      "guaranteedDiscount": 3460,
                       "noDiscounts": 4070
                     }
                   },
                   "medium": {
                     "monthly": {
-                      "allDiscounts": 230,
-                      "guaranteedDiscount": 230,
+                      "allDiscounts": 210,
+                      "guaranteedDiscount": 210,
                       "noDiscounts": 250
                     },
                     "quarterly": {
-                      "allDiscounts": 690,
-                      "guaranteedDiscount": 690,
+                      "allDiscounts": 630,
+                      "guaranteedDiscount": 630,
                       "noDiscounts": 740
                     },
                     "yearly": {
-                      "allDiscounts": 2790,
-                      "guaranteedDiscount": 2790,
+                      "allDiscounts": 2550,
+                      "guaranteedDiscount": 2550,
                       "noDiscounts": 3000
                     }
                   },
                   "small": {
                     "monthly": {
-                      "allDiscounts": 150,
-                      "guaranteedDiscount": 150,
+                      "allDiscounts": 140,
+                      "guaranteedDiscount": 140,
                       "noDiscounts": 160
                     },
                     "quarterly": {
-                      "allDiscounts": 430,
-                      "guaranteedDiscount": 430,
+                      "allDiscounts": 400,
+                      "guaranteedDiscount": 400,
                       "noDiscounts": 470
                     },
                     "yearly": {
-                      "allDiscounts": 1810,
-                      "guaranteedDiscount": 1810,
+                      "allDiscounts": 1660,
+                      "guaranteedDiscount": 1660,
                       "noDiscounts": 1950
                     }
                   }
@@ -22817,227 +22817,103 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "batchId": 1169267,
+                "batchId": 1226854,
                 "contract": [
                   {
-                    "benefitPeriod": "1 Year",
-                    "pricingModel": "TOU",
-                    "solarFit": [
-                      {
-                        "tariffUType": "singleTariff",
-                        "scheme": "OTHER",
-                        "rate": 3,
-                        "singleTariffRates": [
-                          {
-                            "unitPrice": 3,
-                            "rebate": true,
-                            "measureUnit": "KWH"
-                          }
-                        ],
-                        "displayName": "Retailer Feed-in-Tariff",
-                        "description": "EnergyAustralia Retailer Feed-in-Tariff (excl. GST if any)",
-                        "type": "R",
-                        "singleTariffPeriod": "P1Y"
-                      },
-                      {
-                        "tariffUType": "singleTariff",
-                        "scheme": "OTHER",
-                        "singleTariffRates": [
-                          {
-                            "unitPrice": 44,
-                            "measureUnit": "KWH",
-                            "rebate": true
-                          }
-                        ],
-                        "rate": 44,
-                        "displayName": "Government Regulated Feed-in-Tariff",
-                        "description": "Solar Feed-In Scheme pre 31/08/2010",
-                        "type": "G",
-                        "singleTariffPeriod": "P1Y"
-                      },
-                      {
-                        "tariffUType": "singleTariff",
-                        "scheme": "OTHER",
-                        "rate": 44,
-                        "singleTariffRates": [
-                          {
-                            "unitPrice": 44,
-                            "measureUnit": "KWH",
-                            "rebate": true
-                          }
-                        ],
-                        "displayName": "Government Regulated Feed-in-Tariff",
-                        "description": "Solar Feed-In Scheme pre 30/09/2011, first 45kWh per day",
-                        "type": "G",
-                        "singleTariffPeriod": "P1Y"
-                      }
-                    ],
-                    "coolingOffDays": 10,
                     "additionalFeeInformation": "Additional fees and charges may apply. Please refer to www.energyaustralia.com.au/conditions-and-pricing/other-charges.",
-                    "fee": [
-                      {
-                        "description": "Disconnection fee may apply when vacating your property and disconnecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for more details.",
-                        "amount": 66.54,
-                        "feeType": "DiscoF",
-                        "feeTerm": "F"
-                      },
-                      {
-                        "description": "Reconnection fee may apply when moving into your property and connecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for details.",
-                        "amount": 66.54,
-                        "feeType": "RecoF",
-                        "feeTerm": "F"
-                      },
-                      {
-                        "description": "Connection fee may apply when moving into your property and connecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for details.",
-                        "amount": 66.54,
-                        "feeType": "ConnF",
-                        "feeTerm": "F"
-                      },
-                      {
-                        "description": "$12.00 (GST does not currently apply to late payment fees).",
-                        "amount": 12,
-                        "feeType": "LPF",
-                        "feeTerm": "F"
-                      },
-                      {
-                        "description": "Incl. GST. Refer to www.energyaustralia.com.au/home/help-and-support/faqs/paper-bill-fee for details.",
-                        "amount": 1.69,
-                        "feeType": "PBF",
-                        "feeTerm": "F"
-                      }
-                    ],
-                    "networkTariffCode": [
-                      "RTOU",
-                      "RTOUNE"
-                    ],
-                    "termType": "E",
-                    "discount": [
-                      {
-                        "name": "Guaranteed discount",
-                        "description": "Discount applies to market energy charges, and not to fees and other charges such as late payment fees or GreenPower.",
-                        "discountPercent": 7,
-                        "type": "U",
-                        "method": "B",
-                        "category": "O"
-                      }
-                    ],
-                    "networkTariffType": "PT",
-                    "tariffPeriod": [
-                      {
-                        "name": "All year",
-                        "touBlock": [
-                          {
-                            "name": "Peak",
-                            "description": "Between 6am to 10am and 4pm to 12am",
-                            "blockRate": [
-                              {
-                                "unitPrice": 51.1107,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "P",
-                            "timeOfUse": [
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "0600",
-                                "endTime": "0959"
-                              },
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "1600",
-                                "endTime": "2359"
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Off-peak",
-                            "description": "Between 12am and 6am",
-                            "blockRate": [
-                              {
-                                "unitPrice": 29.5914,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "OP",
-                            "timeOfUse": [
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "0000",
-                                "endTime": "0559"
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Shoulder",
-                            "description": "Between 10am and 4pm",
-                            "blockRate": [
-                              {
-                                "unitPrice": 15.4937,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "S",
-                            "timeOfUse": [
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "1000",
-                                "endTime": "1559"
-                              }
-                            ]
-                          }
-                        ],
-                        "endDate": "2024-06-30",
-                        "blockPeriod": "P1D",
-                        "dailySupplyCharge": 163.682,
-                        "startDate": "2023-07-01"
-                      }
-                    ],
-                    "variation": "Prices may be varied in line with your terms and conditions. We will give you notice before any new prices take effect.",
-                    "onExpiry": "The Benefit Period for this plan is 12 months. We will provide you with notice of your options prior to the end of the Benefit Period. Your contract will continue until it is ended by either party.",
-                    "greenCharge": [
-                      {
-                        "chargeType": "A",
-                        "name": "GreenPower 30%",
-                        "description": "GreenPower 30% = $0.0495 x (30% x total usage)",
-                        "option": [
-                          {
-                            "pctGreenPower": 30,
-                            "chargeAmount": 0.0495
-                          }
-                        ]
-                      },
-                      {
-                        "name": "GreenPower 100%",
-                        "chargeType": "A",
-                        "description": "GreenPower 100% = $0.0495 per kWh",
-                        "option": [
-                          {
-                            "pctGreenPower": 100,
-                            "chargeAmount": 0.0495
-                          }
-                        ]
-                      }
-                    ],
-                    "incentive": [
-                      {
-                        "name": "PowerResponse program rebate",
-                        "description": "You may be eligible for our PowerResponse program, and by participating in events, you may be eligible for rebates which may change over time. See website energyaustralia.com.au/power-response for details on eligibility criteria, T&C's and rebates."
-                      }
-                    ],
-                    "fuelType": "E",
-                    "terms": "Please refer to our website www.energyaustralia.com.au for full terms and conditions.",
-                    "timeDefinition": "LOCAL",
+                    "benefitPeriod": "1 Year",
                     "billFrequency": [
                       {
                         "number": 3,
                         "period": "M"
                       }
                     ],
+                    "coolingOffDays": 10,
+                    "discount": [
+                      {
+                        "category": "O",
+                        "description": "Discount applies to market energy charges, and not to fees and other charges such as late payment fees or GreenPower.",
+                        "discountPercent": 15,
+                        "method": "B",
+                        "name": "Guaranteed discount",
+                        "type": "U"
+                      }
+                    ],
+                    "fee": [
+                      {
+                        "amount": 66.54,
+                        "description": "Disconnection fee may apply when vacating your property and disconnecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for more details.",
+                        "feeTerm": "F",
+                        "feeType": "DiscoF"
+                      },
+                      {
+                        "amount": 66.54,
+                        "description": "Reconnection fee may apply when moving into your property and connecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for details.",
+                        "feeTerm": "F",
+                        "feeType": "RecoF"
+                      },
+                      {
+                        "amount": 66.54,
+                        "description": "Connection fee may apply when moving into your property and connecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for details.",
+                        "feeTerm": "F",
+                        "feeType": "ConnF"
+                      },
+                      {
+                        "amount": 12,
+                        "description": "$12.00 (GST does not currently apply to late payment fees).",
+                        "feeTerm": "F",
+                        "feeType": "LPF"
+                      },
+                      {
+                        "amount": 1.69,
+                        "description": "Incl. GST. Refer to www.energyaustralia.com.au/home/help-and-support/faqs/paper-bill-fee for details.",
+                        "feeTerm": "F",
+                        "feeType": "PBF"
+                      }
+                    ],
+                    "fuelType": "E",
+                    "greenCharge": [
+                      {
+                        "chargeType": "A",
+                        "description": "GreenPower 30% = $0.0495 x (30% x total usage)",
+                        "name": "GreenPower 30%",
+                        "option": [
+                          {
+                            "chargeAmount": 0.0495,
+                            "pctGreenPower": 30
+                          }
+                        ]
+                      },
+                      {
+                        "chargeType": "A",
+                        "description": "GreenPower 100% = $0.0495 per kWh",
+                        "name": "GreenPower 100%",
+                        "option": [
+                          {
+                            "chargeAmount": 0.0495,
+                            "pctGreenPower": 100
+                          }
+                        ]
+                      }
+                    ],
+                    "incentive": [
+                      {
+                        "description": "You may be eligible for our PowerResponse program, and by participating in events, you may be eligible for rebates which may change over time. See website energyaustralia.com.au/power-response for details on eligibility criteria, T&C's and rebates.",
+                        "name": "PowerResponse program rebate"
+                      }
+                    ],
+                    "isFixed": false,
                     "meterType": [
                       "Type 4",
                       "Type 4a",
                       "Type 5"
                     ],
+                    "networkTariffCode": [
+                      "RTOU",
+                      "RTOUNE"
+                    ],
+                    "networkTariffType": "PT",
+                    "onExpiry": "The Benefit Period for this plan is 12 months. We will provide you with notice of your options prior to the end of the Benefit Period. Your contract will continue until it is ended by either party.",
                     "paymentOption": [
                       "P",
                       "DD",
@@ -23045,16 +22921,139 @@
                       "CC",
                       "CP"
                     ],
-                    "isFixed": false
+                    "pricingModel": "TOU",
+                    "solarFit": [
+                      {
+                        "description": "EnergyAustralia Retailer Feed-in-Tariff (excl. GST if any)",
+                        "displayName": "Retailer Feed-in-Tariff",
+                        "rate": 3,
+                        "scheme": "OTHER",
+                        "singleTariffPeriod": "P1Y",
+                        "singleTariffRates": [
+                          {
+                            "measureUnit": "KWH",
+                            "rebate": true,
+                            "unitPrice": 3
+                          }
+                        ],
+                        "tariffUType": "singleTariff",
+                        "type": "R"
+                      },
+                      {
+                        "description": "Solar Feed-In Scheme pre 31/08/2010",
+                        "displayName": "Government Regulated Feed-in-Tariff",
+                        "rate": 44,
+                        "scheme": "OTHER",
+                        "singleTariffPeriod": "P1Y",
+                        "singleTariffRates": [
+                          {
+                            "measureUnit": "KWH",
+                            "rebate": true,
+                            "unitPrice": 44
+                          }
+                        ],
+                        "tariffUType": "singleTariff",
+                        "type": "G"
+                      },
+                      {
+                        "description": "Solar Feed-In Scheme pre 30/09/2011, first 45kWh per day",
+                        "displayName": "Government Regulated Feed-in-Tariff",
+                        "rate": 44,
+                        "scheme": "OTHER",
+                        "singleTariffPeriod": "P1Y",
+                        "singleTariffRates": [
+                          {
+                            "measureUnit": "KWH",
+                            "rebate": true,
+                            "unitPrice": 44
+                          }
+                        ],
+                        "tariffUType": "singleTariff",
+                        "type": "G"
+                      }
+                    ],
+                    "tariffPeriod": [
+                      {
+                        "blockPeriod": "P1D",
+                        "dailySupplyCharge": 163.682,
+                        "endDate": "2024-06-30",
+                        "name": "All year",
+                        "startDate": "2023-07-01",
+                        "touBlock": [
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 51.1107
+                              }
+                            ],
+                            "description": "Between 6am to 10am and 4pm to 12am",
+                            "name": "Peak",
+                            "timeOfUse": [
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "endTime": "0959",
+                                "startTime": "0600"
+                              },
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "endTime": "2359",
+                                "startTime": "1600"
+                              }
+                            ],
+                            "timeOfUsePeriod": "P"
+                          },
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 29.5914
+                              }
+                            ],
+                            "description": "Between 12am and 6am",
+                            "name": "Off-peak",
+                            "timeOfUse": [
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "endTime": "0559",
+                                "startTime": "0000"
+                              }
+                            ],
+                            "timeOfUsePeriod": "OP"
+                          },
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 15.4937
+                              }
+                            ],
+                            "description": "Between 10am and 4pm",
+                            "name": "Shoulder",
+                            "timeOfUse": [
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "endTime": "1559",
+                                "startTime": "1000"
+                              }
+                            ],
+                            "timeOfUsePeriod": "S"
+                          }
+                        ]
+                      }
+                    ],
+                    "termType": "E",
+                    "terms": "Please refer to our website www.energyaustralia.com.au for full terms and conditions.",
+                    "timeDefinition": "LOCAL",
+                    "variation": "Prices may be varied in line with your terms and conditions. We will give you notice before any new prices take effect."
                   }
                 ],
                 "customerType": "R",
                 "distributor": "SA Power Networks",
-                "effectiveDate": "2026-10-01",
-                "expiryDate": "2026-12-22",
+                "effectiveDate": "2026-12-22",
                 "fuelType": "E",
                 "genAvailable": true,
-                "planId": "ENE379838MRE25",
+                "planId": "ENE379838MRE26",
                 "planName": "Flexi Plan",
                 "planStatus": "PUBLISHED",
                 "planType": "M",
@@ -23064,8 +23063,8 @@
                 "state": "SA",
                 "supplyArea": [
                   {
-                    "name": "SA Power Networks",
-                    "id": "42"
+                    "id": "42",
+                    "name": "SA Power Networks"
                   }
                 ],
                 "tags": [
@@ -23077,7 +23076,7 @@
                 ],
                 "tariffType": "TOU"
               },
-              "planId": "ENE379838MRE25",
+              "planId": "ENE379838MRE26",
               "postcodes": {
                 "5097": 1
               }
@@ -24325,7 +24324,7 @@
         }
       },
       {
-        "plan_id": "ENE681811MRE14",
+        "plan_id": "ENE681811MRE15",
         "plan_name": "Rate Fix",
         "retailer_name": "EnergyAustralia",
         "plan_type": "TOU",
@@ -24435,133 +24434,48 @@
         ],
         "raw_plan_data_complete": {
           "main_api_response": {
-            "planId": "ENE681811MRE14",
+            "planId": "ENE681811MRE15",
             "planData": {
               "contract": [
                 {
-                  "pricingModel": "TOU",
                   "benefitPeriod": "1 Year",
-                  "solarFit": [
+                  "discount": [
                     {
-                      "tariffUType": "singleTariff",
-                      "scheme": "OTHER",
-                      "singleTariffRates": [
-                        {
-                          "unitPrice": 3,
-                          "rebate": true,
-                          "measureUnit": "KWH"
-                        }
-                      ],
-                      "rate": 3,
-                      "displayName": "Retailer Feed-in-Tariff",
-                      "type": "R",
-                      "singleTariffPeriod": "P1Y"
-                    },
-                    {
-                      "tariffUType": "singleTariff",
-                      "scheme": "OTHER",
-                      "rate": 44,
-                      "singleTariffRates": [
-                        {
-                          "unitPrice": 44,
-                          "rebate": true,
-                          "measureUnit": "KWH"
-                        }
-                      ],
-                      "displayName": "Government Regulated Feed-in-Tariff",
-                      "type": "G",
-                      "singleTariffPeriod": "P1Y"
-                    },
-                    {
-                      "tariffUType": "singleTariff",
-                      "scheme": "OTHER",
-                      "singleTariffRates": [
-                        {
-                          "unitPrice": 44,
-                          "rebate": true,
-                          "measureUnit": "KWH"
-                        }
-                      ],
-                      "rate": 44,
-                      "displayName": "Government Regulated Feed-in-Tariff",
-                      "type": "G",
-                      "singleTariffPeriod": "P1Y"
+                      "category": "O",
+                      "discountPercent": 8,
+                      "method": "B",
+                      "name": "Guaranteed discount",
+                      "type": "U"
                     }
-                  ],
-                  "networkTariffCode": [
-                    "RTOU",
-                    "RTOUNE"
                   ],
                   "fee": [
                     {
                       "amount": 66.54,
-                      "feeType": "DiscoF",
-                      "feeTerm": "F"
+                      "feeTerm": "F",
+                      "feeType": "DiscoF"
                     },
                     {
                       "amount": 66.54,
-                      "feeType": "RecoF",
-                      "feeTerm": "F"
+                      "feeTerm": "F",
+                      "feeType": "RecoF"
                     },
                     {
                       "amount": 66.54,
-                      "feeType": "ConnF",
-                      "feeTerm": "F"
+                      "feeTerm": "F",
+                      "feeType": "ConnF"
                     },
                     {
                       "amount": 12,
-                      "feeType": "LPF",
-                      "feeTerm": "F"
+                      "feeTerm": "F",
+                      "feeType": "LPF"
                     },
                     {
                       "amount": 1.69,
-                      "feeType": "PBF",
-                      "feeTerm": "F"
+                      "feeTerm": "F",
+                      "feeType": "PBF"
                     }
                   ],
-                  "termType": "E",
-                  "discount": [
-                    {
-                      "name": "Guaranteed discount",
-                      "discountPercent": 4,
-                      "type": "U",
-                      "method": "B",
-                      "category": "O"
-                    }
-                  ],
-                  "networkTariffType": "PT",
-                  "tariffPeriod": [
-                    {
-                      "touBlock": [
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 51.1107,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        },
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 29.5914,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        },
-                        {
-                          "blockRate": [
-                            {
-                              "unitPrice": 15.4937,
-                              "measureUnit": "KWH"
-                            }
-                          ]
-                        }
-                      ],
-                      "blockPeriod": "P1D",
-                      "dailySupplyCharge": 163.682
-                    }
-                  ],
+                  "fuelType": "E",
                   "greenCharge": [
                     {
                       "chargeType": "A"
@@ -24575,83 +24489,168 @@
                       "name": "PowerResponse program rebate"
                     }
                   ],
-                  "fuelType": "E",
                   "meterType": [
                     "Type 4",
                     "Type 4a",
                     "Type 5"
                   ],
+                  "networkTariffCode": [
+                    "RTOU",
+                    "RTOUNE"
+                  ],
+                  "networkTariffType": "PT",
                   "paymentOption": [
                     "P",
                     "DD",
                     "BP",
                     "CC",
                     "CP"
-                  ]
+                  ],
+                  "pricingModel": "TOU",
+                  "solarFit": [
+                    {
+                      "displayName": "Retailer Feed-in-Tariff",
+                      "rate": 3,
+                      "scheme": "OTHER",
+                      "singleTariffPeriod": "P1Y",
+                      "singleTariffRates": [
+                        {
+                          "measureUnit": "KWH",
+                          "rebate": true,
+                          "unitPrice": 3
+                        }
+                      ],
+                      "tariffUType": "singleTariff",
+                      "type": "R"
+                    },
+                    {
+                      "displayName": "Government Regulated Feed-in-Tariff",
+                      "rate": 44,
+                      "scheme": "OTHER",
+                      "singleTariffPeriod": "P1Y",
+                      "singleTariffRates": [
+                        {
+                          "measureUnit": "KWH",
+                          "rebate": true,
+                          "unitPrice": 44
+                        }
+                      ],
+                      "tariffUType": "singleTariff",
+                      "type": "G"
+                    },
+                    {
+                      "displayName": "Government Regulated Feed-in-Tariff",
+                      "rate": 44,
+                      "scheme": "OTHER",
+                      "singleTariffPeriod": "P1Y",
+                      "singleTariffRates": [
+                        {
+                          "measureUnit": "KWH",
+                          "rebate": true,
+                          "unitPrice": 44
+                        }
+                      ],
+                      "tariffUType": "singleTariff",
+                      "type": "G"
+                    }
+                  ],
+                  "tariffPeriod": [
+                    {
+                      "blockPeriod": "P1D",
+                      "dailySupplyCharge": 163.682,
+                      "touBlock": [
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 51.1107
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 29.5914
+                            }
+                          ]
+                        },
+                        {
+                          "blockRate": [
+                            {
+                              "measureUnit": "KWH",
+                              "unitPrice": 15.4937
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "termType": "E"
                 }
               ],
               "customerType": "R",
               "fuelType": "E",
-              "planId": "ENE681811MRE14",
+              "planId": "ENE681811MRE15",
               "planName": "Rate Fix",
               "retailerCode": "ENE",
               "retailerId": "9637",
               "retailerName": "EnergyAustralia",
               "tariffType": "TOU"
             },
-            "planType": "E#R#ENE681811MRE14",
+            "planType": "E#R#ENE681811MRE15",
             "postcode": 5097,
             "pcr": {
               "costs": {
                 "electricity": {
                   "large": {
                     "monthly": {
-                      "allDiscounts": 330,
-                      "guaranteedDiscount": 330,
+                      "allDiscounts": 310,
+                      "guaranteedDiscount": 310,
                       "noDiscounts": 340
                     },
                     "quarterly": {
-                      "allDiscounts": 970,
-                      "guaranteedDiscount": 970,
+                      "allDiscounts": 930,
+                      "guaranteedDiscount": 930,
                       "noDiscounts": 1010
                     },
                     "yearly": {
-                      "allDiscounts": 3910,
-                      "guaranteedDiscount": 3910,
+                      "allDiscounts": 3750,
+                      "guaranteedDiscount": 3750,
                       "noDiscounts": 4070
                     }
                   },
                   "medium": {
                     "monthly": {
-                      "allDiscounts": 240,
-                      "guaranteedDiscount": 240,
+                      "allDiscounts": 230,
+                      "guaranteedDiscount": 230,
                       "noDiscounts": 250
                     },
                     "quarterly": {
-                      "allDiscounts": 710,
-                      "guaranteedDiscount": 710,
+                      "allDiscounts": 680,
+                      "guaranteedDiscount": 680,
                       "noDiscounts": 740
                     },
                     "yearly": {
-                      "allDiscounts": 2880,
-                      "guaranteedDiscount": 2880,
+                      "allDiscounts": 2760,
+                      "guaranteedDiscount": 2760,
                       "noDiscounts": 3000
                     }
                   },
                   "small": {
                     "monthly": {
-                      "allDiscounts": 160,
-                      "guaranteedDiscount": 160,
+                      "allDiscounts": 150,
+                      "guaranteedDiscount": 150,
                       "noDiscounts": 160
                     },
                     "quarterly": {
-                      "allDiscounts": 450,
-                      "guaranteedDiscount": 450,
+                      "allDiscounts": 430,
+                      "guaranteedDiscount": 430,
                       "noDiscounts": 470
                     },
                     "yearly": {
-                      "allDiscounts": 1870,
-                      "guaranteedDiscount": 1870,
+                      "allDiscounts": 1790,
+                      "guaranteedDiscount": 1790,
                       "noDiscounts": 1950
                     }
                   }
@@ -24662,226 +24661,103 @@
           "detailed_api_response": {
             "data": {
               "planData": {
-                "batchId": 1169267,
+                "batchId": 1226854,
                 "contract": [
                   {
-                    "pricingModel": "TOU",
-                    "benefitPeriod": "1 Year",
-                    "solarFit": [
-                      {
-                        "tariffUType": "singleTariff",
-                        "scheme": "OTHER",
-                        "singleTariffRates": [
-                          {
-                            "unitPrice": 3,
-                            "rebate": true,
-                            "measureUnit": "KWH"
-                          }
-                        ],
-                        "rate": 3,
-                        "displayName": "Retailer Feed-in-Tariff",
-                        "description": "EnergyAustralia Retailer Feed-in-Tariff (excl. GST if any)",
-                        "type": "R",
-                        "singleTariffPeriod": "P1Y"
-                      },
-                      {
-                        "tariffUType": "singleTariff",
-                        "scheme": "OTHER",
-                        "rate": 44,
-                        "singleTariffRates": [
-                          {
-                            "unitPrice": 44,
-                            "rebate": true,
-                            "measureUnit": "KWH"
-                          }
-                        ],
-                        "displayName": "Government Regulated Feed-in-Tariff",
-                        "description": "Solar Feed-In Scheme pre 31/08/2010",
-                        "type": "G",
-                        "singleTariffPeriod": "P1Y"
-                      },
-                      {
-                        "tariffUType": "singleTariff",
-                        "scheme": "OTHER",
-                        "singleTariffRates": [
-                          {
-                            "unitPrice": 44,
-                            "rebate": true,
-                            "measureUnit": "KWH"
-                          }
-                        ],
-                        "rate": 44,
-                        "displayName": "Government Regulated Feed-in-Tariff",
-                        "description": "Solar Feed-In Scheme pre 30/09/2011, first 45kWh per day",
-                        "type": "G",
-                        "singleTariffPeriod": "P1Y"
-                      }
-                    ],
-                    "coolingOffDays": 10,
                     "additionalFeeInformation": "Additional fees and charges may apply. Please refer to www.energyaustralia.com.au/conditions-and-pricing/other-charges.",
-                    "networkTariffCode": [
-                      "RTOU",
-                      "RTOUNE"
-                    ],
-                    "fee": [
-                      {
-                        "description": "Disconnection fee may apply when vacating your property and disconnecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for more details.",
-                        "amount": 66.54,
-                        "feeType": "DiscoF",
-                        "feeTerm": "F"
-                      },
-                      {
-                        "description": "Reconnection fee may apply when moving into your property and connecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for details.",
-                        "amount": 66.54,
-                        "feeType": "RecoF",
-                        "feeTerm": "F"
-                      },
-                      {
-                        "description": "Connection fee may apply when moving into your property and connecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for details.",
-                        "amount": 66.54,
-                        "feeType": "ConnF",
-                        "feeTerm": "F"
-                      },
-                      {
-                        "description": "$12.00 (GST does not currently apply to late payment fees).",
-                        "amount": 12,
-                        "feeType": "LPF",
-                        "feeTerm": "F"
-                      },
-                      {
-                        "description": "Incl. GST. Refer to www.energyaustralia.com.au/home/help-and-support/faqs/paper-bill-fee for details.",
-                        "amount": 1.69,
-                        "feeType": "PBF",
-                        "feeTerm": "F"
-                      }
-                    ],
-                    "termType": "E",
-                    "discount": [
-                      {
-                        "name": "Guaranteed discount",
-                        "description": "Discount applies to market energy charges, and not to fees and other charges such as late payment fees or GreenPower.",
-                        "discountPercent": 4,
-                        "type": "U",
-                        "method": "B",
-                        "category": "O"
-                      }
-                    ],
-                    "networkTariffType": "PT",
-                    "tariffPeriod": [
-                      {
-                        "name": "All year",
-                        "touBlock": [
-                          {
-                            "name": "Peak",
-                            "description": "Between 6am to 10am and 4pm to 12am",
-                            "blockRate": [
-                              {
-                                "unitPrice": 51.1107,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "P",
-                            "timeOfUse": [
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "0600",
-                                "endTime": "0959"
-                              },
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "1600",
-                                "endTime": "2359"
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Off-peak",
-                            "description": "Between 12am and 6am",
-                            "blockRate": [
-                              {
-                                "unitPrice": 29.5914,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "OP",
-                            "timeOfUse": [
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "0000",
-                                "endTime": "0559"
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Shoulder",
-                            "description": "Between 10am and 4pm",
-                            "blockRate": [
-                              {
-                                "unitPrice": 15.4937,
-                                "measureUnit": "KWH"
-                              }
-                            ],
-                            "timeOfUsePeriod": "S",
-                            "timeOfUse": [
-                              {
-                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
-                                "startTime": "1000",
-                                "endTime": "1559"
-                              }
-                            ]
-                          }
-                        ],
-                        "blockPeriod": "P1D",
-                        "endDate": "2023-06-30",
-                        "dailySupplyCharge": 163.682,
-                        "startDate": "2022-07-01"
-                      }
-                    ],
-                    "onExpiry": "The Fixed Rate Period for this plan is 12 months. We will provide you with notice of your options prior to the end of the Fixed Rate Period. Your contract will continue until it is ended by either party.",
-                    "greenCharge": [
-                      {
-                        "chargeType": "A",
-                        "name": "GreenPower 30%",
-                        "description": "GreenPower 30% = $0.0495 x (30% x total usage)",
-                        "option": [
-                          {
-                            "pctGreenPower": 30,
-                            "chargeAmount": 0.0495
-                          }
-                        ]
-                      },
-                      {
-                        "chargeType": "A",
-                        "name": "GreenPower 100%",
-                        "description": "GreenPower 100% = $0.0495 per kWh",
-                        "option": [
-                          {
-                            "pctGreenPower": 100,
-                            "chargeAmount": 0.0495
-                          }
-                        ]
-                      }
-                    ],
-                    "incentive": [
-                      {
-                        "name": "PowerResponse program rebate",
-                        "description": "You may be eligible for our PowerResponse program, and by participating in events, you may be eligible for rebates which may change over time. See website energyaustralia.com.au/power-response for details on eligibility criteria, T&C's and rebates."
-                      }
-                    ],
-                    "fuelType": "E",
-                    "terms": "Please refer to our website www.energyaustralia.com.au for full terms and conditions.",
-                    "timeDefinition": "LOCAL",
+                    "benefitPeriod": "1 Year",
                     "billFrequency": [
                       {
                         "number": 3,
                         "period": "M"
                       }
                     ],
+                    "coolingOffDays": 10,
+                    "discount": [
+                      {
+                        "category": "O",
+                        "description": "Discount applies to market energy charges, and not to fees and other charges such as late payment fees or GreenPower.",
+                        "discountPercent": 8,
+                        "method": "B",
+                        "name": "Guaranteed discount",
+                        "type": "U"
+                      }
+                    ],
+                    "fee": [
+                      {
+                        "amount": 66.54,
+                        "description": "Disconnection fee may apply when vacating your property and disconnecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for more details.",
+                        "feeTerm": "F",
+                        "feeType": "DiscoF"
+                      },
+                      {
+                        "amount": 66.54,
+                        "description": "Reconnection fee may apply when moving into your property and connecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for details.",
+                        "feeTerm": "F",
+                        "feeType": "RecoF"
+                      },
+                      {
+                        "amount": 66.54,
+                        "description": "Connection fee may apply when moving into your property and connecting electricity to your property (or reading your meter where applicable). Fees may vary and see additional fee information for details.",
+                        "feeTerm": "F",
+                        "feeType": "ConnF"
+                      },
+                      {
+                        "amount": 12,
+                        "description": "$12.00 (GST does not currently apply to late payment fees).",
+                        "feeTerm": "F",
+                        "feeType": "LPF"
+                      },
+                      {
+                        "amount": 1.69,
+                        "description": "Incl. GST. Refer to www.energyaustralia.com.au/home/help-and-support/faqs/paper-bill-fee for details.",
+                        "feeTerm": "F",
+                        "feeType": "PBF"
+                      }
+                    ],
+                    "fuelType": "E",
+                    "greenCharge": [
+                      {
+                        "chargeType": "A",
+                        "description": "GreenPower 30% = $0.0495 x (30% x total usage)",
+                        "name": "GreenPower 30%",
+                        "option": [
+                          {
+                            "chargeAmount": 0.0495,
+                            "pctGreenPower": 30
+                          }
+                        ]
+                      },
+                      {
+                        "chargeType": "A",
+                        "description": "GreenPower 100% = $0.0495 per kWh",
+                        "name": "GreenPower 100%",
+                        "option": [
+                          {
+                            "chargeAmount": 0.0495,
+                            "pctGreenPower": 100
+                          }
+                        ]
+                      }
+                    ],
+                    "incentive": [
+                      {
+                        "description": "You may be eligible for our PowerResponse program, and by participating in events, you may be eligible for rebates which may change over time. See website energyaustralia.com.au/power-response for details on eligibility criteria, T&C's and rebates.",
+                        "name": "PowerResponse program rebate"
+                      }
+                    ],
+                    "isFixed": true,
                     "meterType": [
                       "Type 4",
                       "Type 4a",
                       "Type 5"
                     ],
+                    "networkTariffCode": [
+                      "RTOU",
+                      "RTOUNE"
+                    ],
+                    "networkTariffType": "PT",
+                    "onExpiry": "The Fixed Rate Period for this plan is 12 months. We will provide you with notice of your options prior to the end of the Fixed Rate Period. Your contract will continue until it is ended by either party.",
                     "paymentOption": [
                       "P",
                       "DD",
@@ -24889,16 +24765,138 @@
                       "CC",
                       "CP"
                     ],
-                    "isFixed": true
+                    "pricingModel": "TOU",
+                    "solarFit": [
+                      {
+                        "description": "EnergyAustralia Retailer Feed-in-Tariff (excl. GST if any)",
+                        "displayName": "Retailer Feed-in-Tariff",
+                        "rate": 3,
+                        "scheme": "OTHER",
+                        "singleTariffPeriod": "P1Y",
+                        "singleTariffRates": [
+                          {
+                            "measureUnit": "KWH",
+                            "rebate": true,
+                            "unitPrice": 3
+                          }
+                        ],
+                        "tariffUType": "singleTariff",
+                        "type": "R"
+                      },
+                      {
+                        "description": "Solar Feed-In Scheme pre 31/08/2010",
+                        "displayName": "Government Regulated Feed-in-Tariff",
+                        "rate": 44,
+                        "scheme": "OTHER",
+                        "singleTariffPeriod": "P1Y",
+                        "singleTariffRates": [
+                          {
+                            "measureUnit": "KWH",
+                            "rebate": true,
+                            "unitPrice": 44
+                          }
+                        ],
+                        "tariffUType": "singleTariff",
+                        "type": "G"
+                      },
+                      {
+                        "description": "Solar Feed-In Scheme pre 30/09/2011, first 45kWh per day",
+                        "displayName": "Government Regulated Feed-in-Tariff",
+                        "rate": 44,
+                        "scheme": "OTHER",
+                        "singleTariffPeriod": "P1Y",
+                        "singleTariffRates": [
+                          {
+                            "measureUnit": "KWH",
+                            "rebate": true,
+                            "unitPrice": 44
+                          }
+                        ],
+                        "tariffUType": "singleTariff",
+                        "type": "G"
+                      }
+                    ],
+                    "tariffPeriod": [
+                      {
+                        "blockPeriod": "P1D",
+                        "dailySupplyCharge": 163.682,
+                        "endDate": "2023-06-30",
+                        "name": "All year",
+                        "startDate": "2022-07-01",
+                        "touBlock": [
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 51.1107
+                              }
+                            ],
+                            "description": "Between 6am to 10am and 4pm to 12am",
+                            "name": "Peak",
+                            "timeOfUse": [
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "endTime": "0959",
+                                "startTime": "0600"
+                              },
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "endTime": "2359",
+                                "startTime": "1600"
+                              }
+                            ],
+                            "timeOfUsePeriod": "P"
+                          },
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 29.5914
+                              }
+                            ],
+                            "description": "Between 12am and 6am",
+                            "name": "Off-peak",
+                            "timeOfUse": [
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "endTime": "0559",
+                                "startTime": "0000"
+                              }
+                            ],
+                            "timeOfUsePeriod": "OP"
+                          },
+                          {
+                            "blockRate": [
+                              {
+                                "measureUnit": "KWH",
+                                "unitPrice": 15.4937
+                              }
+                            ],
+                            "description": "Between 10am and 4pm",
+                            "name": "Shoulder",
+                            "timeOfUse": [
+                              {
+                                "days": "SUN|MON|TUE|WED|THU|FRI|SAT",
+                                "endTime": "1559",
+                                "startTime": "1000"
+                              }
+                            ],
+                            "timeOfUsePeriod": "S"
+                          }
+                        ]
+                      }
+                    ],
+                    "termType": "E",
+                    "terms": "Please refer to our website www.energyaustralia.com.au for full terms and conditions.",
+                    "timeDefinition": "LOCAL"
                   }
                 ],
                 "customerType": "R",
                 "distributor": "SA Power Networks",
-                "effectiveDate": "2026-10-01",
-                "expiryDate": "2026-12-22",
+                "effectiveDate": "2026-12-22",
                 "fuelType": "E",
                 "genAvailable": true,
-                "planId": "ENE681811MRE14",
+                "planId": "ENE681811MRE15",
                 "planName": "Rate Fix",
                 "planStatus": "PUBLISHED",
                 "planType": "M",
@@ -24908,8 +24906,8 @@
                 "state": "SA",
                 "supplyArea": [
                   {
-                    "name": "SA Power Networks",
-                    "id": "42"
+                    "id": "42",
+                    "name": "SA Power Networks"
                   }
                 ],
                 "tags": [
@@ -24921,7 +24919,7 @@
                 ],
                 "tariffType": "TOU"
               },
-              "planId": "ENE681811MRE14",
+              "planId": "ENE681811MRE15",
               "postcodes": {
                 "5097": 1
               }
